@@ -33,6 +33,7 @@ class ShortWriteOnce:
             def __enter__(s): return s
             def __exit__(s, *a): s.f.close()
             def __getattr__(s, k): return getattr(s.f, k)
+            def __iter__(s): return iter(s.f)
             def write(s, data):
                 if outer.armed:
                     outer.armed = False

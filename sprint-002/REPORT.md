@@ -1,6 +1,6 @@
 # Engineering Sprint 002: report
 
-2026-12-30. All eight deliverables are finished, and each one reproduces from a fresh folder. Nothing was pushed, merged or published. The two uploaded archives are unchanged.
+2026-12-30. All eight deliverables are finished, and each one reproduces from a fresh folder. Nothing has been merged. The work and two draft pull requests were published afterwards, with the owner's permission. The two uploaded archives are unchanged.
 
 **Most urgent:** Chronicle's `main` branch can lose saved entries in ordinary use. A tested patch is ready.
 
@@ -8,8 +8,8 @@
 
 | # | Question | My recommendation |
 |---|---|---|
-| 1 | Open a draft pull request with the Chronicle patch? | Yes, first. |
-| 2 | The same for OMNIS? | Yes. Three lines, no change to data or interface. |
+| 1 | Open a draft pull request with the Chronicle patch? | Done: [draft #24](https://github.com/ryansctt1994-sudo/cathedral-verified/pull/24). Review and merge it first. |
+| 2 | The same for OMNIS? | Done: [draft #18](https://github.com/ryansctt1994-sudo/OMNIS/pull/18). Three lines, no change to data or interface. |
 | 3 | Apply the FERRY trust patch? It changes trust rules: a missing anchor or trust policy, or an older policy put back, is then refused. | Yes. Today all three pass unnoticed. |
 | 4 | What should "forget" mean in FERRY? The removed text still sits in the ledger's receipts and in exported packages. | Store only a hash of removed lines from now on. Old entries keep their text. |
 | 5 | Which licence for the ledger, the simulator and the claim library? | Yours to choose. The two patches follow their projects (MIT). The 17 claim pairs quoted from the Cathedral package are left out of the public repository. |

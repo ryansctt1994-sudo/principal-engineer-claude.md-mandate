@@ -73,3 +73,13 @@
 - Strict type checks pass only for the ledger.
 
 **Next.** The five decisions in the report, then real power-cut trials and a second annotator.
+
+## 2026-12-30: Pull requests
+
+**Work done.** Opened two drafts: [Chronicle #24](https://github.com/ryansctt1994-sudo/cathedral-verified/pull/24) and [OMNIS #18](https://github.com/ryansctt1994-sudo/OMNIS/pull/18). Neither is merged.
+
+**Observed.** Several open Chronicle drafts harden the same file. With the same nine probes, #9 and #11 still show 3 faults, #16 shows 5 and #19 shows 9. #9, #11 and #16 conflict with `main` at `6bfebd4`.
+
+**Corrections.** `probes.py` crashed on #16 because its fake file could not be iterated. Fixed; the stored verdicts for the original and corrected versions are unchanged. The race test on #16 finished only 2 rounds, too few to conclude anything.
+
+**Next.** The owner picks one Chronicle fix; the overlapping drafts can then be closed or rebased.
