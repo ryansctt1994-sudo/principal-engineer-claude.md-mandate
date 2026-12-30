@@ -1,0 +1,25 @@
+F-01 DEFECT [High] two concurrent writers fork the chain; the ledger can never be exported again
+      attempt 1: 63 entries, 3 problems, first: seq 1: prev_hash link broken
+F-02 DEFECT [High] forget-line deletes the text and its stored copies, then refuses to record that it did
+      refused with 'TRUST_POLICY_INVALID: TRUST_UNSIGNED: si', but the line is gone, 1 entry, verify: ['seq 1: object c43e7a26a31c missing']
+F-03 ok     [High] a forged anchor is accepted when it names its signer 'ledger', so a cut-down package verifies
+F-04 ok     [High] removing anchor.json from a package is not reported, so the same cut needs no forgery
+F-05 ok     [High] deleting trust.json lifts every cap and is not reported
+      refused: TRUST_POLICY_INVALID: TRUST_MISSING: entries were recorded under a trust policy, but trust.json is absent
+F-06 ok     [Medium] an older signed trust policy can be put back without being reported
+      refused: TRUST_POLICY_INVALID: TRUST_ROLLBACK: trust.json is v2, last entry used v3
+F-07 DEFECT [Medium] a crash while storing an object leaves it damaged for good; recording again does not repair it
+      record succeeded, then verify says 'seq 1: object 9dd206755093 content tampered'
+F-08 DEFECT [Medium] a torn last line makes every command fail with a raw JSON error
+      JSONDecodeError: Unterminated string starting at: line 1 column 78 (char 77)
+F-09 ok     [Medium] an entry edited by adding a duplicate JSON key still verifies
+      refused: ledger entry has duplicate keys
+F-10 DEFECT [Medium] forgotten text stays readable in the ledger and in exported packages
+      2 copies left in ledger.jsonl
+F-11 ok     [Medium] ferry_ledger with a repeated label silently drops the first input's claims
+      refused: labels must be unique; a repeated one would hide the earlier input
+F-12 ok     [Medium] a valid package fails verification when one label is a prefix of another
+F-13 ok     [Low] added and removed lines starting with '++' or '--' are left out of the receipt
+F-14 ok     [Low] Ed25519 decodes public keys that are not points on the curve (RFC 8032 5.1.3 requires refusal)
+      refused: not a point on the curve
+5 of 14 probes show a defect

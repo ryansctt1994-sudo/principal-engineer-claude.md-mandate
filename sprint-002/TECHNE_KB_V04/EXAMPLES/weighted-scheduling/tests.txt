@@ -1,0 +1,10 @@
+test_boundary_and_overlap (test_schedule.Tests.test_boundary_and_overlap) ... ok
+test_duplicates (test_schedule.Tests.test_duplicates) ... ok
+test_empty_and_negative (test_schedule.Tests.test_empty_and_negative) ... ok
+test_greedy_counterexample (test_schedule.Tests.test_greedy_counterexample) ... ok
+test_invalid (test_schedule.Tests.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

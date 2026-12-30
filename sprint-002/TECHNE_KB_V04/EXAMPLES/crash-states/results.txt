@@ -1,0 +1,5 @@
+                           can be torn  can be lost
+in_place                           yes           no
+rename_nothing_synced              yes          yes
+rename_file_synced                  no          yes
+rename_all_synced                   no           no

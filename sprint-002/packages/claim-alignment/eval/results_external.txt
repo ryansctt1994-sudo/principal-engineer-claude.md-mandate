@@ -1,0 +1,19 @@
+Cathedral: 17 real claim pairs matched by the FERRY auditor; read by hand, none is a contradiction.
+Pairs reported as contradictory:
+  FERRY auditor v0.1               3   abstained 0
+  word overlap                     0   abstained 0
+  embeddings (MiniLM)              0   abstained 0
+  NLI (RoBERTa-large)              5   abstained 0
+  claimalign, rules only           1   abstained 6
+  claimalign + embeddings          1   abstained 7
+  claimalign + NLI + embeddings    0   abstained 3
+
+SciFact dev (expert labels): 321 evidence/claim pairs, 138 SUPPORT, 71 contradictory, 112 NEI. Percent.
+                                   contra P  contra R    F1  false dis. on SUPPORT  on NEI  abstained
+  FERRY auditor v0.1                     50         1     3                      1       0          0
+  word overlap                            0         0     0                      0       0          0
+  embeddings (MiniLM)                     0         0     0                      0       0          0
+  NLI (RoBERTa-large)                    55        73    63                      9      28          0
+  claimalign, rules only                 40         3     5                      2       0         48
+  claimalign + embeddings                57         6    10                      2       0        152
+  claimalign + NLI + embeddings          63        34    44                      6       5         35

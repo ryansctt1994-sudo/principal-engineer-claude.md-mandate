@@ -1,0 +1,20 @@
+ok     C-01 failed write then continued use
+         acknowledged=2 reloaded=2 verify=True (chain valid: 2 entries, head=a771a82e4f869aef...)
+ok     C-02 failed append stays in memory
+         head() after a failed append excludes the unwritten entry
+ok     C-03 two writers
+         acknowledged=3 reloaded=3 verify=True (chain valid: 3 entries, head=7fdee45fb7a27726...)
+ok     C-05 non-string dict keys
+         refused at append
+ok     C-06 duplicate-key tamper passes verify
+         file now shows amount 999999 first; verify=False (load raised LedgerCorrupt: unreadable line 1 after byte 0: duplicate key)
+ok     C-07 wrong-shape line escapes the ValueError contract
+         escaping exception types: []
+ok     C-08 directory entry not fsynced
+         parent directory fsynced on creation: True
+ok     C-09 caller mutation alters history
+         chain valid: 1 entries, head=e93d311cd56059f9...
+ok     C-10 old anchor rejects honest growth
+         honest append after anchoring -> True: verified against anchor: 1 entries, head matches; 1 later entries not covered
+
+0 of 9 probes show a defect

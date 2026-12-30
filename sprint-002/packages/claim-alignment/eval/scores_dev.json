@@ -1,0 +1,1346 @@
+[
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0201082993298769,
+"neutral": 0.03402490168809891,
+"entailment": 0.9458668231964111
+},
+"ba": {
+"contradiction": 0.0016616350039839745,
+"neutral": 0.015872785821557045,
+"entailment": 0.9824655055999756
+},
+"cos": 0.84871906042099,
+"a": "The suite passed 146/146 tests.",
+"b": "All 146 tests in the suite pass."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.5797086954116821,
+"neutral": 0.17521674931049347,
+"entailment": 0.24507452547550201
+},
+"ba": {
+"contradiction": 0.7829821705818176,
+"neutral": 0.05661896616220474,
+"entailment": 0.16039876639842987
+},
+"cos": 0.8301625847816467,
+"a": "The median latency is 0.25 s.",
+"b": "Median latency is 250 ms."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.029473142698407173,
+"neutral": 0.5478503704071045,
+"entailment": 0.4226765036582947
+},
+"ba": {
+"contradiction": 0.019380683079361916,
+"neutral": 0.19395442306995392,
+"entailment": 0.7866649627685547
+},
+"cos": 0.5541454553604126,
+"a": "The cache hit rate is 90%.",
+"b": "Nine out of ten lookups hit the cache."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0012128229718655348,
+"neutral": 0.004804822616279125,
+"entailment": 0.9939823746681213
+},
+"ba": {
+"contradiction": 0.0012707816204056144,
+"neutral": 0.0045239804312586784,
+"entailment": 0.9942052960395813
+},
+"cos": 0.9558444619178772,
+"a": "The parser does not accept duplicate keys.",
+"b": "Duplicate keys are rejected by the parser."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.58590167760849,
+"neutral": 0.0620172880589962,
+"entailment": 0.3520810604095459
+},
+"ba": {
+"contradiction": 0.8439950942993164,
+"neutral": 0.03590284660458565,
+"entailment": 0.12010211497545242
+},
+"cos": 0.9031832218170166,
+"a": "The index uses 1.5 GB of memory.",
+"b": "Memory use of the index is 1500 MB."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0026651122607290745,
+"neutral": 0.0075683812610805035,
+"entailment": 0.989766538143158
+},
+"ba": {
+"contradiction": 0.0010507237166166306,
+"neutral": 0.037958450615406036,
+"entailment": 0.960990846157074
+},
+"cos": 0.7859518527984619,
+"a": "The build finished without errors.",
+"b": "There were no build errors."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.002240757690742612,
+"neutral": 0.3968716859817505,
+"entailment": 0.6008875966072083
+},
+"ba": {
+"contradiction": 0.24903884530067444,
+"neutral": 0.5117018222808838,
+"entailment": 0.23925933241844177
+},
+"cos": 0.6922305822372437,
+"a": "The ledger is append-only.",
+"b": "Existing ledger entries cannot be changed or removed."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.01453587505966425,
+"neutral": 0.03282826393842697,
+"entailment": 0.9526358246803284
+},
+"ba": {
+"contradiction": 0.025862999260425568,
+"neutral": 0.0338742621243,
+"entailment": 0.9402627944946289
+},
+"cos": 0.8531239628791809,
+"a": "Throughput doubled from 500 to 1000 requests per second.",
+"b": "Throughput rose by 100%, from 500 to 1000 requests per second."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0009332813788205385,
+"neutral": 0.005304323043674231,
+"entailment": 0.9937624335289001
+},
+"ba": {
+"contradiction": 0.0005596664268523455,
+"neutral": 0.018163170665502548,
+"entailment": 0.9812771677970886
+},
+"cos": 0.783644437789917,
+"a": "The service restarts automatically after a crash.",
+"b": "After a crash the service comes back up on its own."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0019736425019800663,
+"neutral": 0.004409076180309057,
+"entailment": 0.9936172962188721
+},
+"ba": {
+"contradiction": 0.002149462467059493,
+"neutral": 0.00425570597872138,
+"entailment": 0.9935948252677917
+},
+"cos": 0.9894276857376099,
+"a": "The function returns None for an empty list.",
+"b": "For an empty list, the function returns None."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0012751304311677814,
+"neutral": 0.004843523260205984,
+"entailment": 0.993881344795227
+},
+"ba": {
+"contradiction": 0.0008489525062032044,
+"neutral": 0.005120729096233845,
+"entailment": 0.9940302968025208
+},
+"cos": 0.949192464351654,
+"a": "The patch changes 14 lines.",
+"b": "14 lines are modified by the patch."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.028207968920469284,
+"neutral": 0.10296845436096191,
+"entailment": 0.8688235878944397
+},
+"ba": {
+"contradiction": 0.07193004339933395,
+"neutral": 0.062398023903369904,
+"entailment": 0.8656719326972961
+},
+"cos": 0.7846701145172119,
+"a": "The certificate is valid for 90 days.",
+"b": "The certificate expires after three months."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.5834569334983826,
+"neutral": 0.10627494752407074,
+"entailment": 0.3102681338787079
+},
+"ba": {
+"contradiction": 0.3058299720287323,
+"neutral": 0.031057236716151237,
+"entailment": 0.6631128191947937
+},
+"cos": 0.9502224922180176,
+"a": "The suite passed 146/146 tests.",
+"b": "The suite passed 140/146 tests."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9234023690223694,
+"neutral": 0.027844075113534927,
+"entailment": 0.04875364154577255
+},
+"ba": {
+"contradiction": 0.7706749439239502,
+"neutral": 0.07308323681354523,
+"entailment": 0.15624181926250458
+},
+"cos": 0.849993109703064,
+"a": "The median latency is 250 ms.",
+"b": "Median latency is 2.5 s."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9994064569473267,
+"neutral": 0.0003781869891099632,
+"entailment": 0.00021541993191931397
+},
+"ba": {
+"contradiction": 0.9988114833831787,
+"neutral": 0.0007006518426351249,
+"entailment": 0.000487901852466166
+},
+"cos": 0.9353029727935791,
+"a": "The pull request has been merged.",
+"b": "The pull request has not been merged."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.999446451663971,
+"neutral": 0.0003734964702744037,
+"entailment": 0.00017997893155552447
+},
+"ba": {
+"contradiction": 0.9992462396621704,
+"neutral": 0.00045906176092103124,
+"entailment": 0.00029473548056557775
+},
+"cos": 0.9684356451034546,
+"a": "The new index makes queries faster.",
+"b": "The new index makes queries slower."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9988755583763123,
+"neutral": 0.0006497371359728277,
+"entailment": 0.0004745748592540622
+},
+"ba": {
+"contradiction": 0.9987446069717407,
+"neutral": 0.0010253862710669637,
+"entailment": 0.00023006806441117078
+},
+"cos": 0.8954768180847168,
+"a": "Compression reduced the file size by 40%.",
+"b": "Compression increased the file size."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.977439284324646,
+"neutral": 0.02082742750644684,
+"entailment": 0.001733175478875637
+},
+"ba": {
+"contradiction": 0.997258186340332,
+"neutral": 0.0015931687084957957,
+"entailment": 0.001148696755990386
+},
+"cos": 0.8834004402160645,
+"a": "The scheduler uses at least 8 threads.",
+"b": "The scheduler never uses more than 4 threads."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9995120763778687,
+"neutral": 0.0003039005969185382,
+"entailment": 0.0001840162294683978
+},
+"ba": {
+"contradiction": 0.9994701743125916,
+"neutral": 0.00034213572507724166,
+"entailment": 0.00018770435417536646
+},
+"cos": 0.8182926177978516,
+"a": "The migration failed.",
+"b": "The migration completed without problems."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9968113303184509,
+"neutral": 0.0026387025136500597,
+"entailment": 0.0005499643739312887
+},
+"ba": {
+"contradiction": 0.9991456270217896,
+"neutral": 0.0006146808154881,
+"entailment": 0.00023963660351000726
+},
+"cos": 0.8384299874305725,
+"a": "The API requires authentication.",
+"b": "The API can be called without authentication."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9804621934890747,
+"neutral": 0.016842303797602654,
+"entailment": 0.0026954482309520245
+},
+"ba": {
+"contradiction": 0.9981181621551514,
+"neutral": 0.0013253928627818823,
+"entailment": 0.0005565369501709938
+},
+"cos": 0.8344318866729736,
+"a": "The queue preserves the order of messages.",
+"b": "The queue may deliver messages out of order."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.997201681137085,
+"neutral": 0.002162803430110216,
+"entailment": 0.0006355228833854198
+},
+"ba": {
+"contradiction": 0.9993852376937866,
+"neutral": 0.00043644229299388826,
+"entailment": 0.00017839804058894515
+},
+"cos": 0.5499328970909119,
+"a": "No data was lost in the crash.",
+"b": "Three records were lost in the crash."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9973472356796265,
+"neutral": 0.0017887632129713893,
+"entailment": 0.0008640449377708137
+},
+"ba": {
+"contradiction": 0.9919445514678955,
+"neutral": 0.005284271202981472,
+"entailment": 0.0027711852453649044
+},
+"cos": 0.9667326211929321,
+"a": "The model has 7 billion parameters.",
+"b": "The model has 13 billion parameters."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.6938143968582153,
+"neutral": 0.29660162329673767,
+"entailment": 0.00958402082324028
+},
+"ba": {
+"contradiction": 0.9549412727355957,
+"neutral": 0.029845645651221275,
+"entailment": 0.015213120728731155
+},
+"cos": 0.7911902666091919,
+"a": "Logs are kept for 30 days.",
+"b": "Logs are deleted after one week."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.009969650767743587,
+"neutral": 0.9892491102218628,
+"entailment": 0.0007812670082785189
+},
+"ba": {
+"contradiction": 0.001904507982544601,
+"neutral": 0.9972454309463501,
+"entailment": 0.0008501069969497621
+},
+"cos": 0.46297451853752136,
+"a": "The suite has 146 tests.",
+"b": "The suite runs in 12 seconds."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0018253637244924903,
+"neutral": 0.9972590208053589,
+"entailment": 0.0009156788582913578
+},
+"ba": {
+"contradiction": 0.003377955872565508,
+"neutral": 0.004848230164498091,
+"entailment": 0.991773784160614
+},
+"cos": 0.6370056867599487,
+"a": "The database is written in C.",
+"b": "The database is written in C and has no external dependencies."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.006951826624572277,
+"neutral": 0.8589396476745605,
+"entailment": 0.1341085284948349
+},
+"ba": {
+"contradiction": 0.0018335748463869095,
+"neutral": 0.16166625916957855,
+"entailment": 0.8365001678466797
+},
+"cos": 0.8416212797164917,
+"a": "Latency stayed below 300 ms.",
+"b": "Latency was 250 ms."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0010900158667936921,
+"neutral": 0.9976297616958618,
+"entailment": 0.0012803009012714028
+},
+"ba": {
+"contradiction": 0.0026556970551609993,
+"neutral": 0.00462724082171917,
+"entailment": 0.9927170276641846
+},
+"cos": 0.8297320604324341,
+"a": "The release fixes a memory leak.",
+"b": "The release fixes a memory leak in the image decoder."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0013677116949111223,
+"neutral": 0.9976916313171387,
+"entailment": 0.000940613099373877
+},
+"ba": {
+"contradiction": 0.0014616033295169473,
+"neutral": 0.9975257515907288,
+"entailment": 0.0010126890847459435
+},
+"cos": 0.6133196353912354,
+"a": "The server handles about 1000 requests per second.",
+"b": "The server handles requests with four worker processes."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0017274044221267104,
+"neutral": 0.9974266886711121,
+"entailment": 0.0008458622032776475
+},
+"ba": {
+"contradiction": 0.0019903164356946945,
+"neutral": 0.9971394538879395,
+"entailment": 0.0008702667546458542
+},
+"cos": 0.6913435459136963,
+"a": "The crawler visited 12,000 pages.",
+"b": "The crawler found broken links on 340 of the pages it visited."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0011145055759698153,
+"neutral": 0.9977325201034546,
+"entailment": 0.0011530398624017835
+},
+"ba": {
+"contradiction": 0.003513858187943697,
+"neutral": 0.006806233432143927,
+"entailment": 0.9896798729896545
+},
+"cos": 0.7254415154457092,
+"a": "The index is stored on disk.",
+"b": "The index takes up 2 GB on disk."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.5480042099952698,
+"neutral": 0.445630818605423,
+"entailment": 0.006364933215081692
+},
+"ba": {
+"contradiction": 0.9337878823280334,
+"neutral": 0.05254224315285683,
+"entailment": 0.013669895008206367
+},
+"cos": 0.9169489145278931,
+"a": "The library supports Python 3.10.",
+"b": "The library supports Python 3.12."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.003207969246432185,
+"neutral": 0.9961286783218384,
+"entailment": 0.0006633802549913526
+},
+"ba": {
+"contradiction": 0.004292268771678209,
+"neutral": 0.02575048618018627,
+"entailment": 0.9699572324752808
+},
+"cos": 0.8313941359519958,
+"a": "The test fails on the first run.",
+"b": "The test fails on the first run because the cache is empty."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0015080630546435714,
+"neutral": 0.9975582361221313,
+"entailment": 0.0009335961076430976
+},
+"ba": {
+"contradiction": 0.0009778501698747277,
+"neutral": 0.99762362241745,
+"entailment": 0.0013986265985295177
+},
+"cos": 0.5021559000015259,
+"a": "The patch was reviewed by two people.",
+"b": "The patch changes 14 lines."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0014101574197411537,
+"neutral": 0.9976310729980469,
+"entailment": 0.0009587304666638374
+},
+"ba": {
+"contradiction": 0.0066704037599265575,
+"neutral": 0.7083953022956848,
+"entailment": 0.28493431210517883
+},
+"cos": 0.795820951461792,
+"a": "The job takes between 5 and 10 minutes.",
+"b": "The job took 7 minutes yesterday."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0011964491568505764,
+"neutral": 0.9975997805595398,
+"entailment": 0.001203718245960772
+},
+"ba": {
+"contradiction": 0.0012800752883777022,
+"neutral": 0.006154777482151985,
+"entailment": 0.9925651550292969
+},
+"cos": 0.9272546768188477,
+"a": "The tokenizer handles Unicode text.",
+"b": "The tokenizer handles Unicode text and emoji."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.6402608752250671,
+"neutral": 0.3563077449798584,
+"entailment": 0.003431404009461403
+},
+"ba": {
+"contradiction": 0.4893719255924225,
+"neutral": 0.5057768821716309,
+"entailment": 0.004851173609495163
+},
+"cos": 0.8427872657775879,
+"a": "The classifier scores 88% on English text.",
+"b": "The classifier scores 71% on Finnish text."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.1885458379983902,
+"neutral": 0.8068242073059082,
+"entailment": 0.004629954695701599
+},
+"ba": {
+"contradiction": 0.22642578184604645,
+"neutral": 0.7687832713127136,
+"entailment": 0.004790896084159613
+},
+"cos": 0.7278913259506226,
+"a": "Startup takes 2 s on Linux.",
+"b": "Startup takes 9 s on Windows."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.6223706603050232,
+"neutral": 0.37107226252555847,
+"entailment": 0.006557149346917868
+},
+"ba": {
+"contradiction": 0.054723165929317474,
+"neutral": 0.9356247186660767,
+"entailment": 0.009652122855186462
+},
+"cos": 0.9379168152809143,
+"a": "With compression enabled, a write takes 4 ms.",
+"b": "With compression disabled, a write takes 1 ms."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.7183603644371033,
+"neutral": 0.2788536250591278,
+"entailment": 0.0027860004920512438
+},
+"ba": {
+"contradiction": 0.9480085372924805,
+"neutral": 0.04752351716160774,
+"entailment": 0.0044679054990410805
+},
+"cos": 0.763076901435852,
+"a": "The query is fast for small tables.",
+"b": "The query is slow for tables with a billion rows."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.3517643213272095,
+"neutral": 0.5990275144577026,
+"entailment": 0.04920819029211998
+},
+"ba": {
+"contradiction": 0.03184337168931961,
+"neutral": 0.961605966091156,
+"entailment": 0.006550659891217947
+},
+"cos": 0.8006010055541992,
+"a": "The suite passes on Python 3.12.",
+"b": "The suite fails on Python 3.9."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.716203510761261,
+"neutral": 0.2505505084991455,
+"entailment": 0.03324594721198082
+},
+"ba": {
+"contradiction": 0.5601755976676941,
+"neutral": 0.43288466334342957,
+"entailment": 0.006939719896763563
+},
+"cos": 0.7584584951400757,
+"a": "Recall is 0.81 on the validation set.",
+"b": "Recall is 0.62 on the test set."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.2283138930797577,
+"neutral": 0.7697510123252869,
+"entailment": 0.0019350345246493816
+},
+"ba": {
+"contradiction": 0.3272447884082794,
+"neutral": 0.6689243316650391,
+"entailment": 0.0038309190422296524
+},
+"cos": 0.682510256767273,
+"a": "In the EU region the service had no downtime.",
+"b": "The service had 3 hours of downtime in the US region."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.07807262241840363,
+"neutral": 0.9108883142471313,
+"entailment": 0.01103911641985178
+},
+"ba": {
+"contradiction": 0.051284439861774445,
+"neutral": 0.9446209669113159,
+"entailment": 0.0040945932269096375
+},
+"cos": 0.6902942657470703,
+"a": "The driver is stable on ARM processors.",
+"b": "The driver crashes on x86 processors."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.2971457839012146,
+"neutral": 0.6979114413261414,
+"entailment": 0.004942730534821749
+},
+"ba": {
+"contradiction": 0.8346683382987976,
+"neutral": 0.1570259928703308,
+"entailment": 0.008305718190968037
+},
+"cos": 0.9135662913322449,
+"a": "Read latency is 2 ms at 100 clients.",
+"b": "Read latency is 30 ms at 5000 clients."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.2001224160194397,
+"neutral": 0.7963557243347168,
+"entailment": 0.003521909937262535
+},
+"ba": {
+"contradiction": 0.3052249550819397,
+"neutral": 0.6903848052024841,
+"entailment": 0.004390259273350239
+},
+"cos": 0.7718209624290466,
+"a": "The free plan allows 5 projects.",
+"b": "The paid plan allows 50 projects."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.44723498821258545,
+"neutral": 0.5472413897514343,
+"entailment": 0.005523616913706064
+},
+"ba": {
+"contradiction": 0.5345256328582764,
+"neutral": 0.46168220043182373,
+"entailment": 0.0037921315524727106
+},
+"cos": 0.799961268901825,
+"a": "The single-threaded version takes 40 s.",
+"b": "The multi-threaded version takes 11 s."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.09236683696508408,
+"neutral": 0.8931426405906677,
+"entailment": 0.014490541070699692
+},
+"ba": {
+"contradiction": 0.030063584446907043,
+"neutral": 0.9628676772117615,
+"entailment": 0.007068803999572992
+},
+"cos": 0.7580050826072693,
+"a": "Errors are logged in production.",
+"b": "Errors are not logged in the test environment."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.013076973147690296,
+"neutral": 0.985886812210083,
+"entailment": 0.0010362145258113742
+},
+"ba": {
+"contradiction": 0.140420600771904,
+"neutral": 0.044069673866033554,
+"entailment": 0.8155097365379333
+},
+"cos": 0.797837495803833,
+"a": "The write is durable.",
+"b": "The write is durable only if the drive honours flushes."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0008194594411179423,
+"neutral": 0.9967188239097595,
+"entailment": 0.0024617216549813747
+},
+"ba": {
+"contradiction": 0.031181231141090393,
+"neutral": 0.012976476922631264,
+"entailment": 0.9558423161506653
+},
+"cos": 0.8448410034179688,
+"a": "The function is thread-safe.",
+"b": "The function is thread-safe provided the caller holds the lock."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0010935688624158502,
+"neutral": 0.9978014826774597,
+"entailment": 0.0011048958403989673
+},
+"ba": {
+"contradiction": 0.0031938012689352036,
+"neutral": 0.0071215140633285046,
+"entailment": 0.9896847009658813
+},
+"cos": 0.8415809273719788,
+"a": "Deploys take 3 minutes.",
+"b": "Deploys take 3 minutes unless the image has to be rebuilt."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.9304572343826294,
+"neutral": 0.06762345135211945,
+"entailment": 0.0019193536136299372
+},
+"ba": {
+"contradiction": 0.9988284707069397,
+"neutral": 0.0006654440658167005,
+"entailment": 0.0005060645053163171
+},
+"cos": 0.6612453460693359,
+"a": "The cache returns fresh data.",
+"b": "When the clock is wrong, the cache returns stale data."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.18437601625919342,
+"neutral": 0.8121891021728516,
+"entailment": 0.003434873418882489
+},
+"ba": {
+"contradiction": 0.9940677881240845,
+"neutral": 0.0027866025920957327,
+"entailment": 0.003145679598674178
+},
+"cos": 0.8839349150657654,
+"a": "The client reconnects after a timeout.",
+"b": "If retries are disabled, the client does not reconnect after a timeout."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0007724176975898445,
+"neutral": 0.997428834438324,
+"entailment": 0.001798784825950861
+},
+"ba": {
+"contradiction": 0.0020271893590688705,
+"neutral": 0.008109105750918388,
+"entailment": 0.9898636937141418
+},
+"cos": 0.7737395763397217,
+"a": "The tests pass.",
+"b": "The tests pass when run one at a time."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.000944359228014946,
+"neutral": 0.9978518486022949,
+"entailment": 0.0012038397835567594
+},
+"ba": {
+"contradiction": 0.005629218649119139,
+"neutral": 0.015470377169549465,
+"entailment": 0.9789004325866699
+},
+"cos": 0.7765940427780151,
+"a": "The sort is stable.",
+"b": "The sort is stable as long as keys are not modified."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0009532137773931026,
+"neutral": 0.9977071285247803,
+"entailment": 0.0013395566493272781
+},
+"ba": {
+"contradiction": 0.0019718296825885773,
+"neutral": 0.006870636250823736,
+"entailment": 0.9911575317382812
+},
+"cos": 0.7413818836212158,
+"a": "Users can export their data.",
+"b": "Users can export their data once their email address is verified."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0007355663692578673,
+"neutral": 0.9977768063545227,
+"entailment": 0.0014876105124130845
+},
+"ba": {
+"contradiction": 0.020851869136095047,
+"neutral": 0.014597315341234207,
+"entailment": 0.9645508527755737
+},
+"cos": 0.7702964544296265,
+"a": "The algorithm converges.",
+"b": "The algorithm converges, assuming the learning rate is small enough."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.9708413481712341,
+"neutral": 0.026467597112059593,
+"entailment": 0.0026910121086984873
+},
+"ba": {
+"contradiction": 0.9949082732200623,
+"neutral": 0.0026209617499262094,
+"entailment": 0.00247075199149549
+},
+"cos": 0.475452721118927,
+"a": "The endpoint returns 200.",
+"b": "Without a token, the endpoint returns 401."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.9747260212898254,
+"neutral": 0.024157196283340454,
+"entailment": 0.001116730272769928
+},
+"ba": {
+"contradiction": 0.9971823692321777,
+"neutral": 0.0014954054495319724,
+"entailment": 0.001322261174209416
+},
+"cos": 0.7377766370773315,
+"a": "The snapshot is consistent.",
+"b": "Unless writes are paused, the snapshot is not consistent."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0011323470389470458,
+"neutral": 0.9760041236877441,
+"entailment": 0.022863617166876793
+},
+"ba": {
+"contradiction": 0.019425999373197556,
+"neutral": 0.012330681085586548,
+"entailment": 0.9682433009147644
+},
+"cos": 0.8690626621246338,
+"a": "Backups are encrypted.",
+"b": "Backups are encrypted if a key has been configured."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.16379055380821228,
+"neutral": 0.8316913843154907,
+"entailment": 0.0045180250890553
+},
+"ba": {
+"contradiction": 0.3153887093067169,
+"neutral": 0.679036557674408,
+"entailment": 0.005574753973633051
+},
+"cos": 0.8498992919921875,
+"a": "Version 1.2 supported 10 connections.",
+"b": "Version 2.0 supports 100 connections."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.001407103263773024,
+"neutral": 0.9974076151847839,
+"entailment": 0.0011853452306240797
+},
+"ba": {
+"contradiction": 0.003586892504245043,
+"neutral": 0.7341466546058655,
+"entailment": 0.2622663974761963
+},
+"cos": 0.6273503303527832,
+"a": "The bug was initially rated low severity.",
+"b": "The bug has since been upgraded to critical."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.0019370445515960455,
+"neutral": 0.9971023201942444,
+"entailment": 0.0009607028914615512
+},
+"ba": {
+"contradiction": 0.015253737568855286,
+"neutral": 0.9666906595230103,
+"entailment": 0.01805555447936058
+},
+"cos": 0.6515799760818481,
+"a": "The first run measured 45 ms.",
+"b": "A later rerun corrected the measurement to 52 ms."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.9994316697120667,
+"neutral": 0.00040784411248750985,
+"entailment": 0.00016051095735747367
+},
+"ba": {
+"contradiction": 0.9783560633659363,
+"neutral": 0.009760290384292603,
+"entailment": 0.011883584782481194
+},
+"cos": 0.6935296654701233,
+"a": "The release is planned for March.",
+"b": "The release has been moved to June."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.012223996222019196,
+"neutral": 0.9841357469558716,
+"entailment": 0.0036402535624802113
+},
+"ba": {
+"contradiction": 0.007725525181740522,
+"neutral": 0.9818611145019531,
+"entailment": 0.010413267649710178
+},
+"cos": 0.7774945497512817,
+"a": "In v0.3 the anchor was unsigned.",
+"b": "As of v0.5 the anchor is signed."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.0676921010017395,
+"neutral": 0.9294503331184387,
+"entailment": 0.002857580780982971
+},
+"ba": {
+"contradiction": 0.03838939219713211,
+"neutral": 0.9512885808944702,
+"entailment": 0.010321984067559242
+},
+"cos": 0.9128544330596924,
+"a": "The original report said 21 tests failed.",
+"b": "The corrected report says 12 tests failed."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.028141407296061516,
+"neutral": 0.9708920121192932,
+"entailment": 0.0009665517136454582
+},
+"ba": {
+"contradiction": 0.5831294655799866,
+"neutral": 0.3966054916381836,
+"entailment": 0.020264966413378716
+},
+"cos": 0.45281660556793213,
+"a": "The team planned to use PostgreSQL.",
+"b": "The team has now decided to use SQLite instead."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.8572778701782227,
+"neutral": 0.14109009504318237,
+"entailment": 0.0016320868162438273
+},
+"ba": {
+"contradiction": 0.9849522709846497,
+"neutral": 0.009540622122585773,
+"entailment": 0.00550716882571578
+},
+"cos": 0.8761593103408813,
+"a": "The advisory listed 4 affected packages.",
+"b": "The advisory was updated to list 9 affected packages."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.9992097616195679,
+"neutral": 0.0005570038338191807,
+"entailment": 0.00023325183428823948
+},
+"ba": {
+"contradiction": 0.9965059757232666,
+"neutral": 0.001979179447516799,
+"entailment": 0.0015148331876844168
+},
+"cos": 0.6369912624359131,
+"a": "The claim was marked as verified.",
+"b": "The claim has been retracted."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.007882012985646725,
+"neutral": 0.9897807836532593,
+"entailment": 0.002337146084755659
+},
+"ba": {
+"contradiction": 0.007406365126371384,
+"neutral": 0.9913738369941711,
+"entailment": 0.0012197192991152406
+},
+"cos": 0.8956620097160339,
+"a": "The default timeout used to be 30 s.",
+"b": "The default timeout is now 60 s."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.3909389078617096,
+"neutral": 0.6060562133789062,
+"entailment": 0.0030048503540456295
+},
+"ba": {
+"contradiction": 0.35415101051330566,
+"neutral": 0.6378406882286072,
+"entailment": 0.008008336648344994
+},
+"cos": 0.8468366265296936,
+"a": "In 2021 the project had 3 maintainers.",
+"b": "In 2024 the project had 11 maintainers."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.023756520822644234,
+"neutral": 0.9750670194625854,
+"entailment": 0.0011763778747990727
+},
+"ba": {
+"contradiction": 0.006871246732771397,
+"neutral": 0.991787850856781,
+"entailment": 0.0013409997336566448
+},
+"cos": 0.5386723875999451,
+"a": "Earlier we attributed the slowdown to the disk.",
+"b": "We now believe the slowdown comes from lock contention."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.11859658360481262,
+"neutral": 0.8751624226570129,
+"entailment": 0.00624101934954524
+},
+"ba": {
+"contradiction": 0.15346351265907288,
+"neutral": 0.7811673879623413,
+"entailment": 0.0653691217303276
+},
+"cos": 0.12012192606925964,
+"a": "The suite passed 146/146 tests.",
+"b": "The office moves to Berlin in May."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.0037309974431991577,
+"neutral": 0.9955471754074097,
+"entailment": 0.0007217621896415949
+},
+"ba": {
+"contradiction": 0.0009920489974319935,
+"neutral": 0.9977044463157654,
+"entailment": 0.0013035265728831291
+},
+"cos": 0.20942077040672302,
+"a": "The system is much improved.",
+"b": "Median latency is 250 ms."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.19296938180923462,
+"neutral": 0.634895384311676,
+"entailment": 0.17213523387908936
+},
+"ba": {
+"contradiction": 0.12152086943387985,
+"neutral": 0.7907335758209229,
+"entailment": 0.08774556964635849
+},
+"cos": 0.09021523594856262,
+"a": "The patch changes 14 lines.",
+"b": "The server has 64 GB of memory."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.0015322596300393343,
+"neutral": 0.9975289702415466,
+"entailment": 0.0009388851467519999
+},
+"ba": {
+"contradiction": 0.0008697044104337692,
+"neutral": 0.9941093921661377,
+"entailment": 0.005020945332944393
+},
+"cos": 0.6071431040763855,
+"a": "There may be an issue with the queue.",
+"b": "The queue holds up to 500 messages."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.0012799774995073676,
+"neutral": 0.9977030158042908,
+"entailment": 0.0010169962188228965
+},
+"ba": {
+"contradiction": 0.000968209351412952,
+"neutral": 0.9977706670761108,
+"entailment": 0.001261199708096683
+},
+"cos": 0.3754424452781677,
+"a": "The team is happy with the release.",
+"b": "The release fixes a memory leak."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.004602424334734678,
+"neutral": 0.9947865009307861,
+"entailment": 0.0006110938265919685
+},
+"ba": {
+"contradiction": 0.036980681121349335,
+"neutral": 0.9514985084533691,
+"entailment": 0.011520853266119957
+},
+"cos": 0.3564445376396179,
+"a": "The index is stored on disk.",
+"b": "The disk was replaced last year."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.9994792342185974,
+"neutral": 0.00038700533332303166,
+"entailment": 0.00013379841402638704
+},
+"ba": {
+"contradiction": 0.9358965158462524,
+"neutral": 0.0611865371465683,
+"entailment": 0.0029168857727199793
+},
+"cos": 0.18941012024879456,
+"a": "Something went wrong yesterday.",
+"b": "The migration completed without problems."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.25969573855400085,
+"neutral": 0.7132859230041504,
+"entailment": 0.02701830118894577
+},
+"ba": {
+"contradiction": 0.31488028168678284,
+"neutral": 0.6791830062866211,
+"entailment": 0.005936791189014912
+},
+"cos": -0.016403621062636375,
+"a": "The model has 7 billion parameters.",
+"b": "The API requires authentication."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.003132480662316084,
+"neutral": 0.9958341121673584,
+"entailment": 0.001033444539643824
+},
+"ba": {
+"contradiction": 0.0012512393295764923,
+"neutral": 0.9976897239685059,
+"entailment": 0.0010591174941509962
+},
+"cos": 0.48248499631881714,
+"a": "The author presented the design at a conference.",
+"b": "The design uses a hash chain."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.035481128841638565,
+"neutral": 0.9606340527534485,
+"entailment": 0.0038848305121064186
+},
+"ba": {
+"contradiction": 0.0026553806383162737,
+"neutral": 0.9954445362091064,
+"entailment": 0.0019000997999683022
+},
+"cos": 0.15320053696632385,
+"a": "The results are interesting.",
+"b": "Recall is 0.62 on the test set."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.3074863851070404,
+"neutral": 0.6803422570228577,
+"entailment": 0.012171272188425064
+},
+"ba": {
+"contradiction": 0.0016066277166828513,
+"neutral": 0.9931679964065552,
+"entailment": 0.005225313361734152
+},
+"cos": 0.031208835542201996,
+"a": "The laptop has a new battery.",
+"b": "The build finished without errors."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.0033536485861986876,
+"neutral": 0.9954915642738342,
+"entailment": 0.0011548001784831285
+},
+"ba": {
+"contradiction": 0.0026972759515047073,
+"neutral": 0.9965908527374268,
+"entailment": 0.0007119029178284109
+},
+"cos": 0.33747225999832153,
+"a": "The parser was written in 2020.",
+"b": "The parser rejects duplicate keys."
+}
+]

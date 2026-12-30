@@ -1,0 +1,9 @@
+configuration                      model      ops  states  failed  failed check
+OMNIS LedgerV2 as is               ordered    182     424       6  durable=6
+          first 'durable' failure: (74, '1 acknowledged, 0 present')
+OMNIS LedgerV2 as is               reorder    182    2954       6  durable=6
+          first 'durable' failure: (74, '1 acknowledged, 0 present')
+OMNIS LedgerV2, synchronous=EXTRA  ordered    188     418       0  
+OMNIS LedgerV2, synchronous=EXTRA  reorder    188    2948       0  
+OMNIS LedgerV2 patched             ordered    192     418       0  
+OMNIS LedgerV2 patched             reorder    192    2948       0  

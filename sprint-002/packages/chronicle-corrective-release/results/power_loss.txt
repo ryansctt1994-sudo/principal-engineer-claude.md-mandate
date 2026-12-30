@@ -1,0 +1,9 @@
+target                                       model      ops  states  failed  failed check
+Chronicle corrected                          ordered     26      33       0  
+Chronicle corrected                          reorder     26     109      50  opens=50
+      first 'opens' failure: after operation 5: LedgerCorrupt: unreadable line 2 after byte 0: Expecting value: line 1 column 1 (char 0)
+Chronicle original                           ordered     25      41       8  durable=8
+      first 'durable' failure: after operation 3: 1 steps had returned, 0 present
+Chronicle original                           reorder     25     117      58  durable=8, opens=50
+      first 'durable' failure: after operation 3: 1 steps had returned, 0 present
+      first 'opens' failure: after operation 4: JSONDecodeError: Expecting value: line 1 column 1 (char 0)

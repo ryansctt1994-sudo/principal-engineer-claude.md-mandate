@@ -1,0 +1,2 @@
+cases=2002; DP matches exact oracle=2002; reversed=2002
+earliest-finish mismatches=1070; explicit counterexample=[(0, 2, 1), (2, 4, 1), (0, 4, 5)]: greedy=2, DP=5

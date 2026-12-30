@@ -1,0 +1,120 @@
+--- a/provenance_ledger.py
++++ b/provenance_ledger.py
+@@ -161,9 +161,16 @@
+ 
+     def trust_verify(self) -> list[str]:
+         problems = []
++        last = self._last_entry() or {}
+         if not self.trust_file.exists():
++            if last.get("trust_policy_hash"):
++                problems.append("TRUST_MISSING: entries were recorded under a trust policy, "
++                                "but trust.json is absent")
+             return problems
+         cfg = self.trust()
++        if cfg.get("policy_version", 1) < last.get("trust_policy_version", 1):
++            problems.append(f"TRUST_ROLLBACK: trust.json is v{cfg.get('policy_version', 1)}, "
++                            f"last entry used v{last['trust_policy_version']}")
+         if cfg.get("policy_hash") != self._policy_hash(cfg):
+             problems.append("TRUST_TAMPERED: policy_hash does not match trust.json contents")
+         if cfg.get("signature"):
+@@ -249,9 +256,17 @@
+     def entries(self) -> list[dict]:
+         if not self.file.exists():
+             return []
+-        return [json.loads(line) for line in
++        def unique(pairs):
++            if len({k for k, _ in pairs}) != len(pairs):
++                raise LedgerError("ledger entry has duplicate keys")
++            return dict(pairs)
++        return [json.loads(line, object_pairs_hook=unique) for line in
+                 self.file.read_text(encoding="utf-8").splitlines() if line.strip()]
+ 
++    def _last_entry(self) -> dict | None:
++        entries = self.entries()
++        return entries[-1] if entries else None
++
+     def _resolve_signer(self, origin: str, signer: str | None):
+         if signer is None:
+             if self._lane_seed(origin) is not None:
+@@ -333,10 +348,10 @@
+         added, removed = [], []
+         if prev_text is not None:
+             diff = difflib.unified_diff(prev_text.splitlines(), new_text.splitlines(), lineterm="")
+-            for line in diff:
+-                if line.startswith("+") and not line.startswith("+++"):
++            for line in list(diff)[2:]:  # the first two lines are the file header
++                if line.startswith("+"):
+                     added.append(line[1:])
+-                elif line.startswith("-") and not line.startswith("---"):
++                elif line.startswith("-"):
+                     removed.append(line[1:])
+         return self._append({
+             "kind": "record", "path": rel, "origin": origin,
+@@ -374,8 +389,13 @@
+         cfg = self.trust(); lanes = cfg.get("lanes", {})
+         required = cfg.get("signed_mode") == "required"
+         ledger_pub = self.public_key
++        newest_policy = 0
+         for e in self.entries():
+             seq, origin = e.get("seq"), e.get("origin", "")
++            if e.get("trust_policy_version", 0) < newest_policy:
++                problems.append(f"seq {seq}: TRUST_ROLLBACK: recorded under policy "
++                                f"v{e['trust_policy_version']} after v{newest_policy}")
++            newest_policy = max(newest_policy, e.get("trust_policy_version", 0))
+             signer = e.get("signer", "ledger" if e.get("signature") else origin)
+             sig = e.get("signature")
+             if not sig:
+@@ -469,7 +489,12 @@
+         lanes = self.trust().get("lanes", {})
+         if signer in lanes and lanes[signer]["pubkey"] != anchor["signer_pub"]:
+             problems.append(f"ANCHOR_SIGNER_MISMATCH: {signer!r} key differs from trust policy")
+-        elif signer and signer != "ledger" and lanes and signer not in lanes:
++        elif signer in (None, "ledger"):  # anchors from before v0.5 name no signer
++            if self.public_key is None:
++                problems.append("ANCHOR_SIGNER_UNKNOWN: signed as 'ledger', but this ledger has no key")
++            elif self.public_key.hex() != anchor["signer_pub"]:
++                problems.append("ANCHOR_SIGNER_MISMATCH: 'ledger' key differs from signing.pub")
++        elif signer not in lanes:
+             problems.append(f"ANCHOR_SIGNER_UNKNOWN: {signer!r} not in trust policy")
+         return problems
+ 
+--- a/evidence_package.py
++++ b/evidence_package.py
+@@ -113,12 +113,16 @@
+         anchor_path = root / "anchor.json"
+         if anchor_path.exists():
+             problems += ledger.verify_anchor(json.loads(anchor_path.read_text()))
++        elif ledger.entries():  # export always writes one
++            problems.append("ANCHOR_MISSING: nothing shows whether the ledger was cut short")
+         # rerun auditor on bundled inputs, compare structure to packet.json
+         packet = json.loads((root / "packet.json").read_text())
+         inputs = []
+         for source in packet["sources"]:
+             label = source["label"]
+-            matches = sorted((root / "inputs").glob(f"{label}-*"))
++            matches = [f for f in sorted((root / "inputs").iterdir()) if f.name.startswith(f"{label}-")]
++            if len(matches) > 1:  # "Kai-" also begins the files of a lane called "Kai-2"
++                matches = [f for f in matches if _sha(f.read_bytes()) == source["sha256"]][:1] or matches
+             if len(matches) != 1:
+                 problems.append(f"input for lane {label!r}: {len(matches)} files bundled")
+             else:
+@@ -147,6 +151,8 @@
+             stored_classification = json.loads((root / "classification.json").read_text())
+             if ledger.classify_entries() != stored_classification:
+                 problems.append("recomputed classification differs from stored")
++        elif ledger.entries():
++            problems.append("classification.json missing")
+         return {"ok": not problems, "problems": problems,
+                 "packet_counts": packet["counts"], "rerun_counts": rerun_counts,
+                 "classification": stored_classification}
+--- a/ferry_ledger.py
++++ b/ferry_ledger.py
+@@ -25,6 +25,8 @@
+ def run(root: Path, inputs: list[tuple[str, Path]], out: Path,
+         json_out: Path | None = None, authority: str = "reported",
+         human: str = "Ryan") -> dict:
++    if len({label for label, _ in inputs}) != len(inputs):
++        raise LedgerError("labels must be unique; a repeated one would hide the earlier input")
+     ledger = Ledger(Path(root).resolve(), human=human)
+     receipts = []
+     for label, path in inputs:

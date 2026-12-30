@@ -1,0 +1,10 @@
+test_empty (test_median.MedianTests.test_empty) ... ok
+test_even_exact (test_median.MedianTests.test_even_exact) ... ok
+test_finite_catalogue (test_median.MedianTests.test_finite_catalogue) ... ok
+test_minimal_duplicate_failure (test_median.MedianTests.test_minimal_duplicate_failure) ... ok
+test_permutation_and_input_unchanged (test_median.MedianTests.test_permutation_and_input_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK

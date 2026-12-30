@@ -1,0 +1,13 @@
+microseconds per entry               median      p99
+bare write + fsync                      133      890
+Chronicle original                      220      754
+Chronicle corrected                     206      983
+SQLite WAL FULL                         180      765
+SQLite DELETE EXTRA                     937     2640
+SQLite WAL NORMAL (not durable)          85      257
+SQLite WAL FULL, batches of 100          21       68
+
+50000 entries: seconds to
+  Chronicle original       open  0.314   verify  0.288
+  Chronicle corrected      open  0.287   verify  0.214
+  SQLite                   open  0.001   verify  0.508

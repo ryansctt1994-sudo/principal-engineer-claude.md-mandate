@@ -1,0 +1,20 @@
+DEFECT C-01 failed write then continued use
+         acknowledged=2 reloaded=None verify=False (load raised JSONDecodeError: Expecting ':' delimiter: line 1 column 23 (char 22))
+DEFECT C-02 failed append stays in memory
+         head() after a failed append includes the unwritten entry
+DEFECT C-03 two writers
+         acknowledged=3 reloaded=3 verify=False (index mismatch at position 2: stored index=1)
+DEFECT C-05 non-string dict keys
+         in memory=True, after reload=False (content tampered at index 0: hash != recomputed hash)
+DEFECT C-06 duplicate-key tamper passes verify
+         file now shows amount 999999 first; verify=True (chain valid: 1 entries, head=733d1877214da915...)
+DEFECT C-07 wrong-shape line escapes the ValueError contract
+         escaping exception types: ['TypeError', 'TypeError', 'TypeError']
+DEFECT C-08 directory entry not fsynced
+         parent directory fsynced on creation: False
+DEFECT C-09 caller mutation alters history
+         content tampered at index 0: hash != recomputed hash
+DEFECT C-10 old anchor rejects honest growth
+         honest append after anchoring -> False: entry count 2 != anchored 1 (truncation/insertion detected)
+
+9 of 9 probes show a defect

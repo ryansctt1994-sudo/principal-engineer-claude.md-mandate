@@ -1,0 +1,12 @@
+target                                       model      ops  states  failed  failed check
+FERRY v0.5 original                          ordered     29     899     884  durable=129, opens=755
+      first 'durable' failure: after operation 6: 1 steps had returned, 0 present
+      first 'opens' failure: after operation 5: ValueError: seq 1: object 6ae293060704 content tampered
+FERRY v0.5 original                          reorder     29    5740    5717  durable=182, opens=5535
+      first 'durable' failure: after operation 6: 1 steps had returned, 0 present
+      first 'opens' failure: after operation 5: ValueError: seq 1: object 6ae293060704 content tampered
+FERRY candidate: safe files                  ordered     65      49       0  
+FERRY candidate: safe files                  reorder     65      77       7  opens=7
+      first 'opens' failure: after operation 22: LedgerDamaged: unreadable entry: Expecting value: line 1 column 1 (char 0)
+FERRY candidate: SQLite                      ordered    135     453       0  
+FERRY candidate: SQLite                      reorder    135    4271       0  

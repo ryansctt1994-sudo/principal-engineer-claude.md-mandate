@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "algorithm-selection": true,
+    "context-grounded-reasoning": true,
+    "decision-value": true,
+    "durable-state": true,
+    "engineering-verification": true,
+    "invariant-checking": true,
+    "numerical-synthesis": true,
+    "sequential-recovery": true,
+    "streaming-statistics": true,
+    "symbolic-verification": true,
+    "systematic-debugging": true
+  },
+  "yaml_version": "6.0.5"
+}

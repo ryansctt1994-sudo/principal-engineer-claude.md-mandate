@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "durable-ledger"
+version = "0.2.0"
+description = "Append-only, hash-chained ledger on SQLite. Standard library only."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+py-modules = ["durable_ledger"]

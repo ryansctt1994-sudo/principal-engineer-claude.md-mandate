@@ -1,0 +1,5 @@
+                   count   what B was told
+no_transaction         1   nothing
+begin                  2   SQLITE_BUSY_SNAPSHOT
+begin_immediate        2   SQLITE_BUSY
+compare_and_set        2   nothing

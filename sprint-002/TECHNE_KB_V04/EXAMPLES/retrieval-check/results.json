@@ -1,0 +1,863 @@
+{
+  "cards": 41,
+  "rows": [
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R01",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "SKILLS/streaming-statistics/SKILL.md",
+        "SKILLS/sequential-recovery/SKILL.md",
+        "EXPERIENCE/streaming.md",
+        "KNOWLEDGE/numerical-stability.md",
+        "KNOWLEDGE/graph-algorithms.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R01",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "SKILLS/streaming-statistics/SKILL.md",
+        "EXPERIENCE/streaming.md",
+        "KNOWLEDGE/numerical-stability.md",
+        "SKILLS/sequential-recovery/SKILL.md",
+        "SKILLS/context-grounded-reasoning/SKILL.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.3333333333333333,
+      "hit": 1,
+      "id": "R02",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/graph-algorithms.md",
+        "SKILLS/algorithm-selection/SKILL.md",
+        "KNOWLEDGE/algorithmic-paradigms.md",
+        "KNOWLEDGE/discrete-math.md",
+        "SKILLS/context-grounded-reasoning/SKILL.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.3333333333333333,
+      "hit": 1,
+      "id": "R02",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/graph-algorithms.md",
+        "SKILLS/context-grounded-reasoning/SKILL.md",
+        "KNOWLEDGE/statistics.md",
+        "SKILLS/algorithm-selection/SKILL.md",
+        "EXPERIENCE/numerics.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.3333333333333333,
+      "hit": 1,
+      "id": "R03",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/identifiability.md",
+        "SKILLS/sequential-recovery/SKILL.md",
+        "SKILLS/systematic-debugging/SKILL.md",
+        "SKILLS/decision-value/SKILL.md",
+        "KNOWLEDGE/decision-value.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.3333333333333333,
+      "hit": 1,
+      "id": "R03",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/identifiability.md",
+        "SKILLS/systematic-debugging/SKILL.md",
+        "KNOWLEDGE/decision-value.md",
+        "EXPERIENCE/testing.md",
+        "SKILLS/sequential-recovery/SKILL.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R04",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "SKILLS/decision-value/SKILL.md",
+        "KNOWLEDGE/decision-value.md",
+        "EXPERIENCE/decision.md",
+        "PATTERNS/behavior-preserving-change.md",
+        "SKILLS/algorithm-selection/SKILL.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.6666666666666666,
+      "hit": 1,
+      "id": "R04",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "SKILLS/decision-value/SKILL.md",
+        "KNOWLEDGE/decision-value.md",
+        "SKILLS/streaming-statistics/SKILL.md",
+        "PATTERNS/behavior-preserving-change.md",
+        "PATTERNS/hypothesis-debugging.md"
+      ],
+      "recall": 0.6666666666666666,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R05",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "EXPERIENCE/numerics.md",
+        "SKILLS/numerical-synthesis/SKILL.md",
+        "KNOWLEDGE/linear-algebra.md",
+        "SKILLS/streaming-statistics/SKILL.md",
+        "KNOWLEDGE/numerical-stability.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R05",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "SKILLS/numerical-synthesis/SKILL.md",
+        "EXPERIENCE/numerics.md",
+        "KNOWLEDGE/numerical-stability.md",
+        "SKILLS/streaming-statistics/SKILL.md",
+        "PATTERNS/behavior-preserving-change.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R06",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/contracts-and-invariants.md",
+        "PATTERNS/behavior-preserving-change.md",
+        "SKILLS/engineering-verification/SKILL.md",
+        "FRONTIER/feedback-grounded-refinement.md",
+        "PATTERNS/oracles.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R06",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "PATTERNS/behavior-preserving-change.md",
+        "SKILLS/engineering-verification/SKILL.md",
+        "PATTERNS/oracles.md",
+        "PATTERNS/hypothesis-debugging.md",
+        "KNOWLEDGE/contracts-and-invariants.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R07",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "PATTERNS/hypothesis-debugging.md",
+        "EXPERIENCE/failure-reduction.md",
+        "KNOWLEDGE/retrieval-evaluation.md",
+        "PATTERNS/behavior-preserving-change.md",
+        "SKILLS/systematic-debugging/SKILL.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.6666666666666666,
+      "hit": 1,
+      "id": "R07",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "PATTERNS/hypothesis-debugging.md",
+        "EXPERIENCE/failure-reduction.md",
+        "KNOWLEDGE/retrieval-evaluation.md",
+        "EXPERIENCE/numerics.md",
+        "KNOWLEDGE/contracts-and-invariants.md"
+      ],
+      "recall": 0.6666666666666666,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.6666666666666666,
+      "hit": 1,
+      "id": "R08",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "EXPERIENCE/weighted-scheduling.md",
+        "KNOWLEDGE/algorithmic-paradigms.md",
+        "EXPERIENCE/failure-reduction.md",
+        "PATTERNS/context-packet.md",
+        "PATTERNS/cost-model.md"
+      ],
+      "recall": 0.6666666666666666,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.6666666666666666,
+      "hit": 1,
+      "id": "R08",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/algorithmic-paradigms.md",
+        "PATTERNS/cost-model.md",
+        "EXPERIENCE/failure-reduction.md",
+        "EXPERIENCE/weighted-scheduling.md",
+        "PATTERNS/candidate-comparison.md"
+      ],
+      "recall": 0.6666666666666666,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.6666666666666666,
+      "hit": 1,
+      "id": "R09",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "SKILLS/engineering-verification/SKILL.md",
+        "PATTERNS/counterexample-reasoning.md",
+        "EXPERIENCE/testing.md",
+        "PATTERNS/behavior-preserving-change.md",
+        "PATTERNS/context-packet.md"
+      ],
+      "recall": 0.6666666666666666,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.3333333333333333,
+      "hit": 1,
+      "id": "R09",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "EXPERIENCE/testing.md",
+        "PATTERNS/candidate-comparison.md",
+        "PATTERNS/behavior-preserving-change.md",
+        "PATTERNS/context-packet.md",
+        "PATTERNS/counterexample-reasoning.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.6666666666666666,
+      "hit": 1,
+      "id": "R10",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "SKILLS/sequential-recovery/SKILL.md",
+        "PATTERNS/hypothesis-debugging.md",
+        "EXPERIENCE/numerics.md",
+        "EXPERIENCE/recovery.md",
+        "SKILLS/systematic-debugging/SKILL.md"
+      ],
+      "recall": 0.6666666666666666,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.3333333333333333,
+      "hit": 1,
+      "id": "R10",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "SKILLS/sequential-recovery/SKILL.md",
+        "PATTERNS/hypothesis-debugging.md",
+        "EXPERIENCE/failure-reduction.md",
+        "PATTERNS/selective-memory.md",
+        "EXPERIENCE/testing.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R11",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/retrieval-evaluation.md",
+        "SKILLS/context-grounded-reasoning/SKILL.md",
+        "PATTERNS/context-packet.md",
+        "FRONTIER/concept-reuse.md",
+        "FRONTIER/context-and-correction.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R11",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/retrieval-evaluation.md",
+        "FRONTIER/context-and-correction.md",
+        "SKILLS/context-grounded-reasoning/SKILL.md",
+        "FRONTIER/concept-reuse.md",
+        "SKILLS/sequential-recovery/SKILL.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R12",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "FRONTIER/agent-skills.md",
+        "PATTERNS/selective-memory.md",
+        "PATTERNS/context-packet.md",
+        "EXPERIENCE/failure-reduction.md",
+        "SKILLS/context-grounded-reasoning/SKILL.md"
+      ],
+      "recall": 1.0,
+      "rr": 0.5
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.6666666666666666,
+      "hit": 1,
+      "id": "R12",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "FRONTIER/agent-skills.md",
+        "PATTERNS/context-packet.md",
+        "PATTERNS/selective-memory.md",
+        "KNOWLEDGE/contracts-and-invariants.md",
+        "SKILLS/engineering-verification/SKILL.md"
+      ],
+      "recall": 0.6666666666666666,
+      "rr": 0.5
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.5,
+      "hit": 1,
+      "id": "R13",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "FRONTIER/feedback-grounded-refinement.md",
+        "SKILLS/context-grounded-reasoning/SKILL.md",
+        "SKILLS/engineering-verification/SKILL.md",
+        "KNOWLEDGE/graph-algorithms.md",
+        "KNOWLEDGE/numerical-stability.md"
+      ],
+      "recall": 0.5,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.5,
+      "hit": 1,
+      "id": "R13",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "FRONTIER/feedback-grounded-refinement.md",
+        "SKILLS/context-grounded-reasoning/SKILL.md",
+        "KNOWLEDGE/graph-algorithms.md",
+        "KNOWLEDGE/numerical-stability.md",
+        "FRONTIER/procedural-memory.md"
+      ],
+      "recall": 0.5,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.5,
+      "hit": 1,
+      "id": "R14",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/linear-algebra.md",
+        "KNOWLEDGE/discrete-math.md",
+        "KNOWLEDGE/retrieval-evaluation.md",
+        "KNOWLEDGE/contracts-and-invariants.md",
+        "KNOWLEDGE/optimization.md"
+      ],
+      "recall": 0.5,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.5,
+      "hit": 1,
+      "id": "R14",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/linear-algebra.md",
+        "KNOWLEDGE/contracts-and-invariants.md",
+        "KNOWLEDGE/discrete-math.md",
+        "KNOWLEDGE/optimization.md",
+        "KNOWLEDGE/retrieval-evaluation.md"
+      ],
+      "recall": 0.5,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.5,
+      "hit": 1,
+      "id": "R15",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/probability.md",
+        "KNOWLEDGE/decision-value.md",
+        "SKILLS/sequential-recovery/SKILL.md",
+        "SKILLS/decision-value/SKILL.md",
+        "SKILLS/streaming-statistics/SKILL.md"
+      ],
+      "recall": 0.5,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R15",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/decision-value.md",
+        "EXPERIENCE/decision.md",
+        "SKILLS/decision-value/SKILL.md",
+        "KNOWLEDGE/identifiability.md",
+        "KNOWLEDGE/probability.md"
+      ],
+      "recall": 1.0,
+      "rr": 0.25
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.3333333333333333,
+      "hit": 1,
+      "id": "R16",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/algorithmic-paradigms.md",
+        "PATTERNS/cost-model.md",
+        "EXPERIENCE/weighted-scheduling.md",
+        "SKILLS/streaming-statistics/SKILL.md",
+        "SKILLS/algorithm-selection/SKILL.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 0.5
+    },
+    {
+      "accepted": false,
+      "gated_recall": 0.0,
+      "hit": 1,
+      "id": "R16",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "PATTERNS/cost-model.md",
+        "KNOWLEDGE/algorithmic-paradigms.md",
+        "EXPERIENCE/weighted-scheduling.md",
+        "KNOWLEDGE/numerical-stability.md",
+        "KNOWLEDGE/contracts-and-invariants.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.6666666666666666,
+      "hit": 1,
+      "id": "R17",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "SKILLS/context-grounded-reasoning/SKILL.md",
+        "PATTERNS/selective-memory.md",
+        "FRONTIER/procedural-memory.md",
+        "FRONTIER/feedback-grounded-refinement.md",
+        "PATTERNS/context-packet.md"
+      ],
+      "recall": 0.6666666666666666,
+      "rr": 0.5
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.6666666666666666,
+      "hit": 1,
+      "id": "R17",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/retrieval-evaluation.md",
+        "FRONTIER/procedural-memory.md",
+        "PATTERNS/selective-memory.md",
+        "FRONTIER/context-and-correction.md",
+        "SKILLS/context-grounded-reasoning/SKILL.md"
+      ],
+      "recall": 0.6666666666666666,
+      "rr": 0.5
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R18",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/graph-algorithms.md",
+        "SKILLS/sequential-recovery/SKILL.md",
+        "KNOWLEDGE/algorithmic-paradigms.md",
+        "EXPERIENCE/weighted-scheduling.md",
+        "SKILLS/algorithm-selection/SKILL.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R18",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "KNOWLEDGE/graph-algorithms.md",
+        "SKILLS/algorithm-selection/SKILL.md",
+        "EXPERIENCE/weighted-scheduling.md",
+        "KNOWLEDGE/algorithmic-paradigms.md",
+        "EXPERIENCE/decision.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R19",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "SKILLS/sequential-recovery/SKILL.md",
+        "EXPERIENCE/recovery.md",
+        "KNOWLEDGE/contracts-and-invariants.md",
+        "EXPERIENCE/numerics.md",
+        "PATTERNS/behavior-preserving-change.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 1.0,
+      "hit": 1,
+      "id": "R19",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "SKILLS/sequential-recovery/SKILL.md",
+        "KNOWLEDGE/contracts-and-invariants.md",
+        "KNOWLEDGE/discrete-math.md",
+        "EXPERIENCE/recovery.md",
+        "EXPERIENCE/decision.md"
+      ],
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.3333333333333333,
+      "hit": 1,
+      "id": "R20",
+      "method": "lexical",
+      "positive": true,
+      "ranked": [
+        "FRONTIER/concept-reuse.md",
+        "SKILLS/decision-value/SKILL.md",
+        "KNOWLEDGE/graph-algorithms.md",
+        "KNOWLEDGE/numerical-stability.md",
+        "KNOWLEDGE/linear-algebra.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "gated_recall": 0.3333333333333333,
+      "hit": 1,
+      "id": "R20",
+      "method": "fused",
+      "positive": true,
+      "ranked": [
+        "FRONTIER/concept-reuse.md",
+        "KNOWLEDGE/graph-algorithms.md",
+        "KNOWLEDGE/numerical-stability.md",
+        "KNOWLEDGE/probability.md",
+        "KNOWLEDGE/linear-algebra.md"
+      ],
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "accepted": true,
+      "id": "N01",
+      "method": "lexical",
+      "positive": false,
+      "ranked": [
+        "EXPERIENCE/streaming.md",
+        "EXPERIENCE/decision.md",
+        "EXPERIENCE/testing.md",
+        "EXPERIENCE/weighted-scheduling.md",
+        "EXPERIENCE/recovery.md"
+      ]
+    },
+    {
+      "accepted": true,
+      "id": "N01",
+      "method": "fused",
+      "positive": false,
+      "ranked": [
+        "EXPERIENCE/testing.md",
+        "EXPERIENCE/decision.md",
+        "EXPERIENCE/numerics.md",
+        "EXPERIENCE/streaming.md",
+        "EXPERIENCE/weighted-scheduling.md"
+      ]
+    },
+    {
+      "accepted": true,
+      "id": "N02",
+      "method": "lexical",
+      "positive": false,
+      "ranked": [
+        "EXPERIENCE/weighted-scheduling.md",
+        "SKILLS/numerical-synthesis/SKILL.md",
+        "EXPERIENCE/failure-reduction.md",
+        "SKILLS/decision-value/SKILL.md",
+        "SKILLS/engineering-verification/SKILL.md"
+      ]
+    },
+    {
+      "accepted": false,
+      "id": "N02",
+      "method": "fused",
+      "positive": false,
+      "ranked": [
+        "SKILLS/decision-value/SKILL.md",
+        "SKILLS/systematic-debugging/SKILL.md",
+        "KNOWLEDGE/algorithmic-paradigms.md",
+        "SKILLS/engineering-verification/SKILL.md",
+        "EXPERIENCE/failure-reduction.md"
+      ]
+    },
+    {
+      "accepted": false,
+      "id": "N03",
+      "method": "lexical",
+      "positive": false,
+      "ranked": [
+        "FRONTIER/context-and-correction.md",
+        "FRONTIER/agent-skills.md",
+        "FRONTIER/concept-reuse.md",
+        "PATTERNS/selective-memory.md",
+        "KNOWLEDGE/retrieval-evaluation.md"
+      ]
+    },
+    {
+      "accepted": false,
+      "id": "N03",
+      "method": "fused",
+      "positive": false,
+      "ranked": [
+        "FRONTIER/concept-reuse.md",
+        "FRONTIER/context-and-correction.md",
+        "FRONTIER/agent-skills.md",
+        "FRONTIER/evolutionary-methods.md",
+        "KNOWLEDGE/retrieval-evaluation.md"
+      ]
+    },
+    {
+      "accepted": true,
+      "id": "N04",
+      "method": "lexical",
+      "positive": false,
+      "ranked": [
+        "SKILLS/numerical-synthesis/SKILL.md",
+        "SKILLS/streaming-statistics/SKILL.md",
+        "SKILLS/sequential-recovery/SKILL.md",
+        "KNOWLEDGE/discrete-math.md",
+        "PATTERNS/oracles.md"
+      ]
+    },
+    {
+      "accepted": false,
+      "id": "N04",
+      "method": "fused",
+      "positive": false,
+      "ranked": [
+        "EXPERIENCE/decision.md",
+        "SKILLS/sequential-recovery/SKILL.md",
+        "EXPERIENCE/testing.md",
+        "EXPERIENCE/weighted-scheduling.md",
+        "EXPERIENCE/recovery.md"
+      ]
+    },
+    {
+      "accepted": true,
+      "id": "N05",
+      "method": "lexical",
+      "positive": false,
+      "ranked": [
+        "EXPERIENCE/decision.md",
+        "SKILLS/sequential-recovery/SKILL.md",
+        "EXPERIENCE/weighted-scheduling.md",
+        "EXPERIENCE/numerics.md",
+        "KNOWLEDGE/optimization.md"
+      ]
+    },
+    {
+      "accepted": true,
+      "id": "N05",
+      "method": "fused",
+      "positive": false,
+      "ranked": [
+        "EXPERIENCE/decision.md",
+        "KNOWLEDGE/numerical-stability.md",
+        "SKILLS/numerical-synthesis/SKILL.md",
+        "SKILLS/sequential-recovery/SKILL.md",
+        "EXPERIENCE/numerics.md"
+      ]
+    },
+    {
+      "accepted": true,
+      "id": "N06",
+      "method": "lexical",
+      "positive": false,
+      "ranked": [
+        "PATTERNS/context-packet.md",
+        "EXPERIENCE/failure-reduction.md",
+        "PATTERNS/cost-model.md",
+        "KNOWLEDGE/statistics.md",
+        "PATTERNS/behavior-preserving-change.md"
+      ]
+    },
+    {
+      "accepted": false,
+      "id": "N06",
+      "method": "fused",
+      "positive": false,
+      "ranked": [
+        "PATTERNS/behavior-preserving-change.md",
+        "PATTERNS/cost-model.md",
+        "EXPERIENCE/recovery.md",
+        "EXPERIENCE/failure-reduction.md",
+        "EXPERIENCE/weighted-scheduling.md"
+      ]
+    }
+  ],
+  "summary": {
+    "fused": {
+      "controls": 6,
+      "false_returns": 6,
+      "gated_false_returns": 2,
+      "gated_recall": 0.65,
+      "hit": 1,
+      "positives": 20,
+      "recall": 0.6666666666666666,
+      "rr": 0.9125
+    },
+    "lexical": {
+      "controls": 6,
+      "false_returns": 6,
+      "gated_false_returns": 5,
+      "gated_recall": 0.725,
+      "hit": 1,
+      "positives": 20,
+      "recall": 0.725,
+      "rr": 0.925
+    }
+  }
+}

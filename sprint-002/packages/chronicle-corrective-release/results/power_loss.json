@@ -1,0 +1,73 @@
+{
+ "python": "3.13.18",
+ "platform": "linux",
+ "seeds": 40,
+ "results": [
+  {
+   "target": "Chronicle corrected",
+   "model": "ordered",
+   "operations": 26,
+   "states": 33,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "unknown"
+  },
+  {
+   "target": "Chronicle corrected",
+   "model": "reorder",
+   "operations": 26,
+   "states": 109,
+   "failed": 50,
+   "failures": {
+    "opens": 50
+   },
+   "first": {
+    "opens": [
+     5,
+     "LedgerCorrupt: unreadable line 2 after byte 0: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   "expect": "unknown"
+  },
+  {
+   "target": "Chronicle original",
+   "model": "ordered",
+   "operations": 25,
+   "states": 41,
+   "failed": 8,
+   "failures": {
+    "durable": 8
+   },
+   "first": {
+    "durable": [
+     3,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "Chronicle original",
+   "model": "reorder",
+   "operations": 25,
+   "states": 117,
+   "failed": 58,
+   "failures": {
+    "durable": 8,
+    "opens": 50
+   },
+   "first": {
+    "durable": [
+     3,
+     "1 steps had returned, 0 present"
+    ],
+    "opens": [
+     4,
+     "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   "expect": "unsafe"
+  }
+ ]
+}

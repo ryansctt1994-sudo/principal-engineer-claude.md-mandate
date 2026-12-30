@@ -1,0 +1,9 @@
+test_known_verdicts (test_crash_states.Tests.test_known_verdicts) ... ok
+test_new_name_is_uncertain_until_the_directory_is_synced (test_crash_states.Tests.test_new_name_is_uncertain_until_the_directory_is_synced) ... ok
+test_synced_write_is_certain (test_crash_states.Tests.test_synced_write_is_certain) ... ok
+test_unsynced_write_may_be_absent_partial_or_whole (test_crash_states.Tests.test_unsynced_write_may_be_absent_partial_or_whole) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

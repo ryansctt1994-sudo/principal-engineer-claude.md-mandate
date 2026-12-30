@@ -1,0 +1,29 @@
+configuration                      model      ops  states  failed  failed check
+SQLite WAL, FULL (default)         ordered     83     246       0  
+SQLite WAL, FULL (default)         reorder     83    1759       0  
+SQLite DELETE, EXTRA               ordered    147     317       0  
+SQLite DELETE, EXTRA               reorder    147    2576       0  
+SQLite DELETE, FULL                ordered    140     323       6  durable=6
+          first 'durable' failure: (32, '1 acknowledged, 0 present')
+SQLite DELETE, FULL                reorder    140    2582       6  durable=6
+          first 'durable' failure: (32, '1 acknowledged, 0 present')
+control: SQLite WAL, NORMAL        ordered     76     555     317  durable=317
+          first 'durable' failure: (24, '1 acknowledged, 0 present')
+control: SQLite WAL, NORMAL        reorder     76    2679    1252  durable=1252
+          first 'durable' failure: (24, '1 acknowledged, 0 present')
+control: SQLite DELETE, OFF        ordered    105   10925   10114  durable=5615, opens=4334, writable=165
+          first 'durable' failure: (22, '1 acknowledged, 0 present')
+          first 'opens' failure: (3, 'NotALedger: database disk image is malformed')
+          first 'writable' failure: (8, 'DatabaseError: database disk image is malformed')
+control: SQLite DELETE, OFF        reorder    105   39557   34689  durable=7813, opens=26242, writable=634
+          first 'durable' failure: (22, '1 acknowledged, 0 present')
+          first 'opens' failure: (3, 'NotALedger: database disk image is malformed')
+          first 'writable' failure: (5, 'DatabaseError: database disk image is malformed')
+Chronicle original                 ordered     25      41       8  durable=8
+          first 'durable' failure: (3, '1 acknowledged, 0 present')
+Chronicle original                 reorder     25     117      58  durable=8, opens=50
+          first 'durable' failure: (3, '1 acknowledged, 0 present')
+          first 'opens' failure: (4, 'JSONDecodeError: Expecting value: line 1 column 1 (char 0)')
+Chronicle corrected                ordered     26      33       0  
+Chronicle corrected                reorder     26     109      50  opens=50
+          first 'opens' failure: (5, 'LedgerCorrupt: unreadable line 2 after byte 0: Expecting value: line 1 column 1 (char 0)')

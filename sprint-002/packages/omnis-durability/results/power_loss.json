@@ -1,0 +1,169 @@
+{
+ "python": "3.13.18",
+ "platform": "linux",
+ "seeds": 40,
+ "results": [
+  {
+   "target": "omnis/ledger_v2 as published",
+   "model": "ordered",
+   "operations": 182,
+   "states": 417,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     74,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "omnis/ledger_v2 as published",
+   "model": "reorder",
+   "operations": 182,
+   "states": 2939,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     74,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "evidence.Stage as published",
+   "model": "ordered",
+   "operations": 182,
+   "states": 392,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     68,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "evidence.Stage as published",
+   "model": "reorder",
+   "operations": 182,
+   "states": 2968,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     68,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "reaudit.Journal as published",
+   "model": "ordered",
+   "operations": 220,
+   "states": 469,
+   "failed": 8,
+   "failures": {
+    "durable": 8
+   },
+   "first": {
+    "durable": [
+     68,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "reaudit.Journal as published",
+   "model": "reorder",
+   "operations": 220,
+   "states": 3564,
+   "failed": 8,
+   "failures": {
+    "durable": 8
+   },
+   "first": {
+    "durable": [
+     68,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "omnis/ledger_v2 patched",
+   "model": "ordered",
+   "operations": 192,
+   "states": 411,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "omnis/ledger_v2 patched",
+   "model": "reorder",
+   "operations": 192,
+   "states": 2933,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "evidence.Stage patched",
+   "model": "ordered",
+   "operations": 192,
+   "states": 386,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "evidence.Stage patched",
+   "model": "reorder",
+   "operations": 192,
+   "states": 2962,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "reaudit.Journal patched",
+   "model": "ordered",
+   "operations": 232,
+   "states": 461,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "reaudit.Journal patched",
+   "model": "reorder",
+   "operations": 232,
+   "states": 3556,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  }
+ ]
+}

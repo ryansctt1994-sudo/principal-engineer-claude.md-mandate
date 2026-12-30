@@ -1,0 +1,169 @@
+{
+ "python": "3.13.18",
+ "platform": "linux",
+ "seeds": 40,
+ "results": [
+  {
+   "target": "ledger, defaults (WAL, EXTRA)",
+   "model": "ordered",
+   "operations": 83,
+   "states": 246,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "ledger, defaults (WAL, EXTRA)",
+   "model": "reorder",
+   "operations": 83,
+   "states": 1759,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "ledger, DELETE with default level",
+   "model": "ordered",
+   "operations": 147,
+   "states": 317,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "ledger, DELETE with default level",
+   "model": "reorder",
+   "operations": 147,
+   "states": 2576,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "control: DELETE, FULL",
+   "model": "ordered",
+   "operations": 140,
+   "states": 323,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     32,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "control: DELETE, FULL",
+   "model": "reorder",
+   "operations": 140,
+   "states": 2582,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     32,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "control: WAL, NORMAL",
+   "model": "ordered",
+   "operations": 76,
+   "states": 555,
+   "failed": 317,
+   "failures": {
+    "durable": 317
+   },
+   "first": {
+    "durable": [
+     24,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "control: WAL, NORMAL",
+   "model": "reorder",
+   "operations": 76,
+   "states": 2679,
+   "failed": 1252,
+   "failures": {
+    "durable": 1252
+   },
+   "first": {
+    "durable": [
+     24,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "control: DELETE, OFF",
+   "model": "ordered",
+   "operations": 105,
+   "states": 10925,
+   "failed": 10114,
+   "failures": {
+    "durable": 5615,
+    "opens": 4334,
+    "writable": 165
+   },
+   "first": {
+    "durable": [
+     22,
+     "1 steps had returned, 0 present"
+    ],
+    "opens": [
+     3,
+     "NotALedger: database disk image is malformed"
+    ],
+    "writable": [
+     8,
+     "DatabaseError: database disk image is malformed"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "control: DELETE, OFF",
+   "model": "reorder",
+   "operations": 105,
+   "states": 39557,
+   "failed": 34689,
+   "failures": {
+    "durable": 7813,
+    "opens": 26242,
+    "writable": 634
+   },
+   "first": {
+    "durable": [
+     22,
+     "1 steps had returned, 0 present"
+    ],
+    "opens": [
+     3,
+     "NotALedger: database disk image is malformed"
+    ],
+    "writable": [
+     5,
+     "DatabaseError: database disk image is malformed"
+    ]
+   },
+   "expect": "unsafe"
+  }
+ ]
+}

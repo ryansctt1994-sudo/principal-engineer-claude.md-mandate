@@ -1,0 +1,10 @@
+test_interval_of_no_difference (test_score.Tests.test_interval_of_no_difference) ... ok
+test_lexical_baseline_is_the_pilots (test_score.Tests.test_lexical_baseline_is_the_pilots) ... ok
+test_plain_queries_keep_the_relevance_sets (test_score.Tests.test_plain_queries_keep_the_relevance_sets) ... ok
+test_separation (test_score.Tests.test_separation) ... ok
+test_stored_results_are_reproduced (test_score.Tests.test_stored_results_are_reproduced) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.151s
+
+OK

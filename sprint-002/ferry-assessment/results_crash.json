@@ -1,0 +1,98 @@
+{
+ "python": "3.13.18",
+ "platform": "linux",
+ "seeds": 40,
+ "results": [
+  {
+   "target": "FERRY v0.5 original",
+   "model": "ordered",
+   "operations": 29,
+   "states": 899,
+   "failed": 884,
+   "failures": {
+    "durable": 129,
+    "opens": 755
+   },
+   "first": {
+    "durable": [
+     6,
+     "1 steps had returned, 0 present"
+    ],
+    "opens": [
+     5,
+     "ValueError: seq 1: object 6ae293060704 content tampered"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "FERRY v0.5 original",
+   "model": "reorder",
+   "operations": 29,
+   "states": 5740,
+   "failed": 5717,
+   "failures": {
+    "durable": 182,
+    "opens": 5535
+   },
+   "first": {
+    "durable": [
+     6,
+     "1 steps had returned, 0 present"
+    ],
+    "opens": [
+     5,
+     "ValueError: seq 1: object 6ae293060704 content tampered"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "FERRY candidate: safe files",
+   "model": "ordered",
+   "operations": 65,
+   "states": 49,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "unknown"
+  },
+  {
+   "target": "FERRY candidate: safe files",
+   "model": "reorder",
+   "operations": 65,
+   "states": 77,
+   "failed": 7,
+   "failures": {
+    "opens": 7
+   },
+   "first": {
+    "opens": [
+     22,
+     "LedgerDamaged: unreadable entry: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   "expect": "unknown"
+  },
+  {
+   "target": "FERRY candidate: SQLite",
+   "model": "ordered",
+   "operations": 135,
+   "states": 453,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "FERRY candidate: SQLite",
+   "model": "reorder",
+   "operations": 135,
+   "states": 4271,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  }
+ ]
+}

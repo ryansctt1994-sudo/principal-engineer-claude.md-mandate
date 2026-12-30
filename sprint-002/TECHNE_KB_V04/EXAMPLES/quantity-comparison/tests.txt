@@ -1,0 +1,11 @@
+test_limits (test_quantity.Tests.test_limits) ... ok
+test_neighbours_differ (test_quantity.Tests.test_neighbours_differ) ... ok
+test_other_dimensions_are_not_a_conflict (test_quantity.Tests.test_other_dimensions_are_not_a_conflict) ... ok
+test_refuses_what_it_cannot_read (test_quantity.Tests.test_refuses_what_it_cannot_read) ... ok
+test_symmetric (test_quantity.Tests.test_symmetric) ... ok
+test_units_and_precision (test_quantity.Tests.test_units_and_precision) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK

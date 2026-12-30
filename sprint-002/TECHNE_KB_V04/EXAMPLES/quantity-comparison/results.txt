@@ -1,0 +1,8 @@
+1.2 m           1200 mm      agree
+1.20 m          1230 mm      conflict
+1.2 m           1.3 m        conflict
+9 ms            4 ms         conflict
+at most 100 ms  0.04 s       within
+at most 100 ms  2 s          conflict
+at most 9 s     at most 4 s  within
+5 ms            5 %          not comparable

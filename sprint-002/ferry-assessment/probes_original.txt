@@ -1,0 +1,29 @@
+F-01 DEFECT [High] two concurrent writers fork the chain; the ledger can never be exported again
+      attempt 1: 64 entries, 2 problems, first: seq 1: prev_hash link broken
+F-02 DEFECT [High] forget-line deletes the text and its stored copies, then refuses to record that it did
+      refused with 'TRUST_POLICY_INVALID: TRUST_UNSIGNED: si', but the line is gone, 1 entry, verify: ['seq 1: object c43e7a26a31c missing']
+F-03 DEFECT [High] a forged anchor is accepted when it names its signer 'ledger', so a cut-down package verifies
+      retraction entry removed, package reports ok: true
+F-04 DEFECT [High] removing anchor.json from a package is not reported, so the same cut needs no forgery
+      retraction entry and anchor removed, package reports ok: true
+F-05 DEFECT [High] deleting trust.json lifts every cap and is not reported
+      no problem reported; then an unknown lane recorded at 'verified' (2 entries)
+F-06 DEFECT [Medium] an older signed trust policy can be put back without being reported
+      policy went v3 -> v2; the lifted cap was used; no problem reported
+F-07 DEFECT [Medium] a crash while storing an object leaves it damaged for good; recording again does not repair it
+      record succeeded, then verify says 'seq 1: object 9dd206755093 content tampered'
+F-08 DEFECT [Medium] a torn last line makes every command fail with a raw JSON error
+      JSONDecodeError: Unterminated string starting at: line 1 column 78 (char 77)
+F-09 DEFECT [Medium] an entry edited by adding a duplicate JSON key still verifies
+      the file now also says origin Ryan; verify reports nothing
+F-10 DEFECT [Medium] forgotten text stays readable in the ledger and in exported packages
+      2 copies left in ledger.jsonl
+F-11 DEFECT [Medium] ferry_ledger with a repeated label silently drops the first input's claims
+      2 claims extracted, 1 in the packet
+F-12 DEFECT [Medium] a valid package fails verification when one label is a prefix of another
+      input for lane 'Kai': 2 files bundled
+F-13 DEFECT [Low] added and removed lines starting with '++' or '--' are left out of the receipt
+      added=[] removed=[]
+F-14 DEFECT [Low] Ed25519 decodes public keys that are not points on the curve (RFC 8032 5.1.3 requires refusal)
+      y=2 is decoded, and trust_add_lane accepts it
+14 of 14 probes show a defect

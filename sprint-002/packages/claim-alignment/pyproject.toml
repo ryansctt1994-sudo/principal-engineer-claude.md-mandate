@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claimalign"
+version = "0.3.0"
+description = "Structured comparison of technical and scientific claims, with abstention"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+models = ["numpy>=1.24", "onnxruntime>=1.17", "tokenizers>=0.20,<1"]
+
+[tool.setuptools]
+packages = ["claimalign", "claimalign.backends"]

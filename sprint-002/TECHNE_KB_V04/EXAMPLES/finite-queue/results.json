@@ -1,0 +1,64 @@
+{
+  "good": {
+    "counterexample": null,
+    "pass_": true,
+    "states": 45,
+    "transitions": 135
+  },
+  "mutant": {
+    "actual": [
+      [
+        0,
+        0,
+        null
+      ],
+      1,
+      2
+    ],
+    "counterexample": [
+      "put0",
+      "put0",
+      "put0",
+      "get",
+      "put0",
+      "get",
+      "put0",
+      "get"
+    ],
+    "expected": [
+      0,
+      0
+    ],
+    "pass_": false,
+    "states": 45,
+    "transitions": 114
+  },
+  "random_long_good": {
+    "executed_transitions": 288,
+    "failures": 0,
+    "first_failure_step": null,
+    "horizon": 12,
+    "traces": 24
+  },
+  "random_long_mutant": {
+    "executed_transitions": 286,
+    "failures": 2,
+    "first_failure_step": 11,
+    "horizon": 12,
+    "traces": 24
+  },
+  "random_short_good": {
+    "executed_transitions": 144,
+    "failures": 0,
+    "first_failure_step": null,
+    "horizon": 6,
+    "traces": 24
+  },
+  "random_short_mutant": {
+    "executed_transitions": 144,
+    "failures": 0,
+    "first_failure_step": null,
+    "horizon": 6,
+    "traces": 24
+  }
+}

@@ -1,0 +1,84 @@
+equivalent	The suite passed 146/146 tests.	All 146 tests in the suite pass.
+equivalent	The median latency is 0.25 s.	Median latency is 250 ms.
+equivalent	The cache hit rate is 90%.	Nine out of ten lookups hit the cache.
+equivalent	The parser does not accept duplicate keys.	Duplicate keys are rejected by the parser.
+equivalent	The index uses 1.5 GB of memory.	Memory use of the index is 1500 MB.
+equivalent	The build finished without errors.	There were no build errors.
+equivalent	The ledger is append-only.	Existing ledger entries cannot be changed or removed.
+equivalent	Throughput doubled from 500 to 1000 requests per second.	Throughput rose by 100%, from 500 to 1000 requests per second.
+equivalent	The service restarts automatically after a crash.	After a crash the service comes back up on its own.
+equivalent	The function returns None for an empty list.	For an empty list, the function returns None.
+equivalent	The patch changes 14 lines.	14 lines are modified by the patch.
+equivalent	The certificate is valid for 90 days.	The certificate expires after three months.
+contradictory	The suite passed 146/146 tests.	The suite passed 140/146 tests.
+contradictory	The median latency is 250 ms.	Median latency is 2.5 s.
+contradictory	The pull request has been merged.	The pull request has not been merged.
+contradictory	The new index makes queries faster.	The new index makes queries slower.
+contradictory	Compression reduced the file size by 40%.	Compression increased the file size.
+contradictory	The scheduler uses at least 8 threads.	The scheduler never uses more than 4 threads.
+contradictory	The migration failed.	The migration completed without problems.
+contradictory	The API requires authentication.	The API can be called without authentication.
+contradictory	The queue preserves the order of messages.	The queue may deliver messages out of order.
+contradictory	No data was lost in the crash.	Three records were lost in the crash.
+contradictory	The model has 7 billion parameters.	The model has 13 billion parameters.
+contradictory	Logs are kept for 30 days.	Logs are deleted after one week.
+compatible	The suite has 146 tests.	The suite runs in 12 seconds.
+compatible	The database is written in C.	The database is written in C and has no external dependencies.
+compatible	Latency stayed below 300 ms.	Latency was 250 ms.
+compatible	The release fixes a memory leak.	The release fixes a memory leak in the image decoder.
+compatible	The server handles about 1000 requests per second.	The server handles requests with four worker processes.
+compatible	The crawler visited 12,000 pages.	The crawler found broken links on 340 of the pages it visited.
+compatible	The index is stored on disk.	The index takes up 2 GB on disk.
+compatible	The library supports Python 3.10.	The library supports Python 3.12.
+compatible	The test fails on the first run.	The test fails on the first run because the cache is empty.
+compatible	The patch was reviewed by two people.	The patch changes 14 lines.
+compatible	The job takes between 5 and 10 minutes.	The job took 7 minutes yesterday.
+compatible	The tokenizer handles Unicode text.	The tokenizer handles Unicode text and emoji.
+different_scope	The classifier scores 88% on English text.	The classifier scores 71% on Finnish text.
+different_scope	Startup takes 2 s on Linux.	Startup takes 9 s on Windows.
+different_scope	With compression enabled, a write takes 4 ms.	With compression disabled, a write takes 1 ms.
+different_scope	The query is fast for small tables.	The query is slow for tables with a billion rows.
+different_scope	The suite passes on Python 3.12.	The suite fails on Python 3.9.
+different_scope	Recall is 0.81 on the validation set.	Recall is 0.62 on the test set.
+different_scope	In the EU region the service had no downtime.	The service had 3 hours of downtime in the US region.
+different_scope	The driver is stable on ARM processors.	The driver crashes on x86 processors.
+different_scope	Read latency is 2 ms at 100 clients.	Read latency is 30 ms at 5000 clients.
+different_scope	The free plan allows 5 projects.	The paid plan allows 50 projects.
+different_scope	The single-threaded version takes 40 s.	The multi-threaded version takes 11 s.
+different_scope	Errors are logged in production.	Errors are not logged in the test environment.
+conditional	The write is durable.	The write is durable only if the drive honours flushes.
+conditional	The function is thread-safe.	The function is thread-safe provided the caller holds the lock.
+conditional	Deploys take 3 minutes.	Deploys take 3 minutes unless the image has to be rebuilt.
+conditional	The cache returns fresh data.	When the clock is wrong, the cache returns stale data.
+conditional	The client reconnects after a timeout.	If retries are disabled, the client does not reconnect after a timeout.
+conditional	The tests pass.	The tests pass when run one at a time.
+conditional	The sort is stable.	The sort is stable as long as keys are not modified.
+conditional	Users can export their data.	Users can export their data once their email address is verified.
+conditional	The algorithm converges.	The algorithm converges, assuming the learning rate is small enough.
+conditional	The endpoint returns 200.	Without a token, the endpoint returns 401.
+conditional	The snapshot is consistent.	Unless writes are paused, the snapshot is not consistent.
+conditional	Backups are encrypted.	Backups are encrypted if a key has been configured.
+revised	Version 1.2 supported 10 connections.	Version 2.0 supports 100 connections.
+revised	The bug was initially rated low severity.	The bug has since been upgraded to critical.
+revised	The first run measured 45 ms.	A later rerun corrected the measurement to 52 ms.
+revised	The release is planned for March.	The release has been moved to June.
+revised	In v0.3 the anchor was unsigned.	As of v0.5 the anchor is signed.
+revised	The original report said 21 tests failed.	The corrected report says 12 tests failed.
+revised	The team planned to use PostgreSQL.	The team has now decided to use SQLite instead.
+revised	The advisory listed 4 affected packages.	The advisory was updated to list 9 affected packages.
+revised	The claim was marked as verified.	The claim has been retracted.
+revised	The default timeout used to be 30 s.	The default timeout is now 60 s.
+revised	In 2021 the project had 3 maintainers.	In 2024 the project had 11 maintainers.
+revised	Earlier we attributed the slowdown to the disk.	We now believe the slowdown comes from lock contention.
+insufficient	The suite passed 146/146 tests.	The office moves to Berlin in May.
+insufficient	The system is much improved.	Median latency is 250 ms.
+insufficient	The patch changes 14 lines.	The server has 64 GB of memory.
+insufficient	There may be an issue with the queue.	The queue holds up to 500 messages.
+insufficient	The team is happy with the release.	The release fixes a memory leak.
+insufficient	The index is stored on disk.	The disk was replaced last year.
+insufficient	Something went wrong yesterday.	The migration completed without problems.
+insufficient	The model has 7 billion parameters.	The API requires authentication.
+insufficient	The author presented the design at a conference.	The design uses a hash chain.
+insufficient	The results are interesting.	Recall is 0.62 on the test set.
+insufficient	The laptop has a new battery.	The build finished without errors.
+insufficient	The parser was written in 2020.	The parser rejects duplicate keys.

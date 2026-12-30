@@ -1,0 +1,7 @@
+length cases buggy_mismatches corrected_mismatches
+1 3 0 0
+2 9 0 0
+3 27 18 0
+4 81 48 0
+5 243 130 0
+witness [0, 0, 1] buggy 1/2 correct 0

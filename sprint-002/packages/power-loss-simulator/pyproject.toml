@@ -1,0 +1,7 @@
+[project]
+name = "crashsim"
+version = "0.2.0"
+description = "Finds data that software loses in a power cut, by replaying its real file operations"
+requires-python = ">=3.10"
+dependencies = []
+# Not a Python requirement: Linux, glibc and gcc. Run it in place; there is nothing to install.

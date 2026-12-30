@@ -1,0 +1,25 @@
+{
+  "cards": 41,
+  "summary": {
+    "fused": {
+      "controls": 6,
+      "false_returns": 6,
+      "gated_false_returns": 2,
+      "gated_recall": 0.65,
+      "hit": 1,
+      "positives": 20,
+      "recall": 0.6666666666666666,
+      "rr": 0.9125
+    },
+    "lexical": {
+      "controls": 6,
+      "false_returns": 6,
+      "gated_false_returns": 5,
+      "gated_recall": 0.725,
+      "hit": 1,
+      "positives": 20,
+      "recall": 0.725,
+      "rr": 0.925
+    }
+  }
+}

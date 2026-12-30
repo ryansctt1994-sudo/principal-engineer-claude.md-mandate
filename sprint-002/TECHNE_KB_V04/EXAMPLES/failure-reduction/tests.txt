@@ -1,0 +1,9 @@
+test_correction (test_duplicate_sum.Tests.test_correction) ... ok
+test_reduced_failure (test_duplicate_sum.Tests.test_reduced_failure) ... ok
+test_rejects_nonfailure (test_duplicate_sum.Tests.test_rejects_nonfailure) ... ok
+test_small_domain (test_duplicate_sum.Tests.test_small_domain) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK

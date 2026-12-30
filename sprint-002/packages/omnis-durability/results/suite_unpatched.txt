@@ -1,0 +1,11 @@
+.........omnis_foundation_build-001/foundation/consistency.py:46: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f8223c071f0>
+  def rebuild(a, b, known):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+omnis_foundation_build-001/foundation/consistency.py:46: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f8223c075b0>
+  def rebuild(a, b, known):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.......s............sssssss.......................................sssssssss........................................................................................................................
+----------------------------------------------------------------------
+Ran 204 tests in 16.921s
+
+OK (skipped=17)

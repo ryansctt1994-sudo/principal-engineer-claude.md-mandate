@@ -1,0 +1,10 @@
+test_cancel_domain (test_symbolic.Tests.test_cancel_domain) ... ok
+test_cancelled_float (test_symbolic.Tests.test_cancelled_float) ... ok
+test_conjugate (test_symbolic.Tests.test_conjugate) ... ok
+test_exact_candidate (test_symbolic.Tests.test_exact_candidate) ... ok
+test_root_domain (test_symbolic.Tests.test_root_domain) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.072s
+
+OK

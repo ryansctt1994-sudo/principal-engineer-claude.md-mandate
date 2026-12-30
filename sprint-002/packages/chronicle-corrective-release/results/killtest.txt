@@ -1,0 +1,1 @@
+chronicle: 110 kills, 27620 entries, 27601 acknowledged, 0 lost, 18 duplicates from retries, 0 worker errors []

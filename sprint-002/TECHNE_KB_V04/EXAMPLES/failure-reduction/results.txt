@@ -1,0 +1,2 @@
+original=[4, 1, 4, 2, 7, 7, 3]; reduced=[7, 7]; predicate checks=9
+observed=7; expected=14

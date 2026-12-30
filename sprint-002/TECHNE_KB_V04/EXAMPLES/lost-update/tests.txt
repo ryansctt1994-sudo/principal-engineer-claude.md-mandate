@@ -1,0 +1,9 @@
+test_begin_immediate_makes_b_wait (test_lost_update.Tests.test_begin_immediate_makes_b_wait) ... ok
+test_begin_refuses_the_stale_writer (test_lost_update.Tests.test_begin_refuses_the_stale_writer) ... ok
+test_compare_and_set_needs_no_lock (test_lost_update.Tests.test_compare_and_set_needs_no_lock) ... ok
+test_no_transaction_loses_one_silently (test_lost_update.Tests.test_no_transaction_loses_one_silently) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.017s
+
+OK

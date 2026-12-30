@@ -1,0 +1,20 @@
+dev: 84 pairs, 12 per label. Percent.
+                                accuracy (95% CI)  answered acc. ans.  macro F1  contra P  contra R false dis.
+always 'compatible'              14 (  7 to  21)       100        14         4         -         0          0
+FERRY auditor v0.1               29 ( 19 to  38)       100        29        17        20        58         39
+word overlap                     29 ( 19 to  38)       100        29        19         -         0          0
+embeddings (MiniLM)              31 ( 21 to  40)       100        31        22         -         0          0
+NLI (RoBERTa-large)              44 ( 33 to  55)       100        44        33        40       100         25
+claimalign, rules only           79 ( 69 to  87)        86        92        83        90        75          1
+claimalign + embeddings          80 ( 71 to  88)        85        94        85        91        83          1
+claimalign + NLI + embeddings    92 ( 86 to  96)        99        93        92        92       100          1
+
+claimalign + NLI + embeddings, rows = truth:
+                  equivalen  contradic  compatibl  different  condition    revised  insuffici  abstained
+equivalent               10          .          2          .          .          .          .          .
+contradictory             .         12          .          .          .          .          .          .
+compatible                .          1         10          .          .          .          1          .
+different_scope           .          .          .         12          .          .          .          .
+conditional               .          .          .          .         12          .          .          .
+revised                   .          .          .          .          .         12          .          .
+insufficient              .          .          2          .          .          .          9          1

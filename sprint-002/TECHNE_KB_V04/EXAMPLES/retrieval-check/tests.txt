@@ -1,0 +1,10 @@
+test_corpus (test_retrieval.Tests.test_corpus) ... ok
+test_fusion (test_retrieval.Tests.test_fusion) ... ok
+test_gate (test_retrieval.Tests.test_gate) ... ok
+test_metrics (test_retrieval.Tests.test_metrics) ... ok
+test_token_and_cosine (test_retrieval.Tests.test_token_and_cosine) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.189s
+
+OK

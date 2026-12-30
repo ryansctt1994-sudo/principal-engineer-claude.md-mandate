@@ -1,0 +1,242 @@
+{
+ "python": "3.13.18",
+ "platform": "linux",
+ "seeds": 40,
+ "results": [
+  {
+   "target": "append, fsync file and directory",
+   "model": "ordered",
+   "operations": 15,
+   "states": 10,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "append, fsync file and directory",
+   "model": "reorder",
+   "operations": 15,
+   "states": 10,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "append without fsync",
+   "model": "ordered",
+   "operations": 11,
+   "states": 20,
+   "failed": 10,
+   "failures": {
+    "durable": 10
+   },
+   "first": {
+    "durable": [
+     3,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "append without fsync",
+   "model": "reorder",
+   "operations": 11,
+   "states": 47,
+   "failed": 37,
+   "failures": {
+    "durable": 10,
+    "opens": 27
+   },
+   "first": {
+    "durable": [
+     3,
+     "1 steps had returned, 0 present"
+    ],
+    "opens": [
+     4,
+     "ValueError: invalid literal for int() with base 10: b'\\x00\\x002'"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "append, new file's directory not synced",
+   "model": "ordered",
+   "operations": 13,
+   "states": 14,
+   "failed": 4,
+   "failures": {
+    "durable": 4
+   },
+   "first": {
+    "durable": [
+     3,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "append, new file's directory not synced",
+   "model": "reorder",
+   "operations": 13,
+   "states": 14,
+   "failed": 4,
+   "failures": {
+    "durable": 4
+   },
+   "first": {
+    "durable": [
+     3,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "append in new subdirectory, all synced",
+   "model": "ordered",
+   "operations": 18,
+   "states": 11,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "append in new subdirectory, all synced",
+   "model": "reorder",
+   "operations": 18,
+   "states": 11,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "append in new subdirectory, parent not synced",
+   "model": "ordered",
+   "operations": 16,
+   "states": 15,
+   "failed": 4,
+   "failures": {
+    "durable": 4
+   },
+   "first": {
+    "durable": [
+     5,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "append in new subdirectory, parent not synced",
+   "model": "reorder",
+   "operations": 16,
+   "states": 15,
+   "failed": 4,
+   "failures": {
+    "durable": 4
+   },
+   "first": {
+    "durable": [
+     5,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "replace by rename, all synced",
+   "model": "ordered",
+   "operations": 24,
+   "states": 17,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "replace by rename, all synced",
+   "model": "reorder",
+   "operations": 24,
+   "states": 17,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "replace by rename, data not synced",
+   "model": "ordered",
+   "operations": 20,
+   "states": 26,
+   "failed": 10,
+   "failures": {
+    "opens": 10
+   },
+   "first": {
+    "opens": [
+     2,
+     "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "replace by rename, data not synced",
+   "model": "reorder",
+   "operations": 20,
+   "states": 28,
+   "failed": 11,
+   "failures": {
+    "opens": 11
+   },
+   "first": {
+    "opens": [
+     2,
+     "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "replace by rename, directory not synced",
+   "model": "ordered",
+   "operations": 20,
+   "states": 37,
+   "failed": 20,
+   "failures": {
+    "durable": 20
+   },
+   "first": {
+    "durable": [
+     4,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "replace by rename, directory not synced",
+   "model": "reorder",
+   "operations": 20,
+   "states": 37,
+   "failed": 20,
+   "failures": {
+    "durable": 20
+   },
+   "first": {
+    "durable": [
+     4,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  }
+ ]
+}

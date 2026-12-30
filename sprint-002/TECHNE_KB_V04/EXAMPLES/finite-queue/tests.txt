@@ -1,0 +1,10 @@
+test_complete (test_queue.Tests.test_complete) ... ok
+test_fifo_and_full (test_queue.Tests.test_fifo_and_full) ... ok
+test_initial_and_empty (test_queue.Tests.test_initial_and_empty) ... ok
+test_mutant_replay (test_queue.Tests.test_mutant_replay) ... ok
+test_random_correct_control (test_queue.Tests.test_random_correct_control) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

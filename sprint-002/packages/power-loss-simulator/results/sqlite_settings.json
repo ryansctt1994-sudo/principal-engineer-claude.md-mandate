@@ -1,0 +1,292 @@
+{
+ "python": "3.13.18",
+ "platform": "linux",
+ "seeds": 40,
+ "results": [
+  {
+   "target": "SQLite WAL, NORMAL",
+   "model": "ordered",
+   "operations": 60,
+   "states": 373,
+   "failed": 211,
+   "failures": {
+    "durable": 211
+   },
+   "first": {
+    "durable": [
+     20,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "SQLite WAL, NORMAL",
+   "model": "reorder",
+   "operations": 60,
+   "states": 1823,
+   "failed": 1085,
+   "failures": {
+    "durable": 1085
+   },
+   "first": {
+    "durable": [
+     20,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "SQLite WAL, FULL",
+   "model": "ordered",
+   "operations": 67,
+   "states": 166,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite WAL, FULL",
+   "model": "reorder",
+   "operations": 67,
+   "states": 1088,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite WAL, EXTRA",
+   "model": "ordered",
+   "operations": 67,
+   "states": 166,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite WAL, EXTRA",
+   "model": "reorder",
+   "operations": 67,
+   "states": 1088,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite DELETE, NORMAL",
+   "model": "ordered",
+   "operations": 108,
+   "states": 230,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     25,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "SQLite DELETE, NORMAL",
+   "model": "reorder",
+   "operations": 108,
+   "states": 1880,
+   "failed": 40,
+   "failures": {
+    "durable": 6,
+    "opens": 34
+   },
+   "first": {
+    "durable": [
+     25,
+     "1 steps had returned, 0 present"
+    ],
+    "opens": [
+     18,
+     "DatabaseError: database disk image is malformed"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "SQLite DELETE, FULL",
+   "model": "ordered",
+   "operations": 115,
+   "states": 230,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     27,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "SQLite DELETE, FULL",
+   "model": "reorder",
+   "operations": 115,
+   "states": 1574,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     27,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "SQLite DELETE, EXTRA",
+   "model": "ordered",
+   "operations": 122,
+   "states": 224,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite DELETE, EXTRA",
+   "model": "reorder",
+   "operations": 122,
+   "states": 1568,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite TRUNCATE, FULL",
+   "model": "ordered",
+   "operations": 116,
+   "states": 218,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite TRUNCATE, FULL",
+   "model": "reorder",
+   "operations": 116,
+   "states": 1575,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite PERSIST, FULL",
+   "model": "ordered",
+   "operations": 116,
+   "states": 143,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite PERSIST, FULL",
+   "model": "reorder",
+   "operations": 116,
+   "states": 955,
+   "failed": 0,
+   "failures": {},
+   "first": {},
+   "expect": "safe"
+  },
+  {
+   "target": "SQLite DELETE, OFF",
+   "model": "ordered",
+   "operations": 80,
+   "states": 6842,
+   "failed": 6094,
+   "failures": {
+    "durable": 3805,
+    "opens": 2289
+   },
+   "first": {
+    "durable": [
+     17,
+     "1 steps had returned, 0 present"
+    ],
+    "opens": [
+     3,
+     "DatabaseError: database disk image is malformed"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "SQLite DELETE, OFF",
+   "model": "reorder",
+   "operations": 80,
+   "states": 25619,
+   "failed": 20350,
+   "failures": {
+    "durable": 6286,
+    "opens": 14064
+   },
+   "first": {
+    "durable": [
+     17,
+     "1 steps had returned, 0 present"
+    ],
+    "opens": [
+     3,
+     "DatabaseError: database disk image is malformed"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "SQLite, plain sqlite3.connect()",
+   "model": "ordered",
+   "operations": 115,
+   "states": 230,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     27,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  },
+  {
+   "target": "SQLite, plain sqlite3.connect()",
+   "model": "reorder",
+   "operations": 115,
+   "states": 1574,
+   "failed": 6,
+   "failures": {
+    "durable": 6
+   },
+   "first": {
+    "durable": [
+     27,
+     "1 steps had returned, 0 present"
+    ]
+   },
+   "expect": "unsafe"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+equivalent	The enzyme loses half its activity after 30 minutes at 60 °C.	At 60 °C the enzyme's activity halves within half an hour.
+equivalent	The sample's melting point is 1,085 °C.	The sample melts at 1085 degrees Celsius.
+equivalent	Mean annual rainfall at the station was 1.2 m.	The station received 1200 mm of rain per year on average.
+equivalent	Three of the 12 patients relapsed.	25% of the patients had a relapse.
+equivalent	The drug did not reduce blood pressure.	Blood pressure was not lowered by the drug.
+equivalent	The pump delivers 2 litres per minute.	The pump's flow rate is 2000 mL/min.
+equivalent	Tensile strength rose from 400 MPa to 480 MPa.	Tensile strength increased by 20%, from 400 to 480 MPa.
+equivalent	The reaction is exothermic.	The reaction releases heat.
+equivalent	No adverse events were recorded in the trial.	The trial had zero adverse events.
+equivalent	The detector's efficiency is about 0.92.	Detector efficiency is roughly 92%.
+equivalent	The outage lasted an hour and a half.	The outage lasted 90 minutes.
+equivalent	All 48 samples tested positive.	48/48 samples were positive.
+contradictory	The alloy's density is 7.8 g/cm3.	The alloy's density is 6.9 g/cm3.
+contradictory	Caffeine intake increased reaction speed in the trial.	Caffeine intake decreased reaction speed in the trial.
+contradictory	The glacier retreated 40 m in 2019.	In 2019 the glacier advanced by 40 m.
+contradictory	The gene is expressed in liver tissue.	The gene is not expressed in liver tissue.
+contradictory	At least 95% of the seeds germinated.	Only 71% of the seeds germinated.
+contradictory	The backup job completed successfully last night.	Last night's backup job failed.
+contradictory	The catalyst remained stable for more than 500 hours.	The catalyst degraded after 120 hours.
+contradictory	The vaccine reduced hospital admissions.	The vaccine had no effect on hospital admissions.
+contradictory	The planet's orbital period is 11.2 days.	The planet orbits its star every 19 days.
+contradictory	The bridge has a load limit of 40 tonnes.	The bridge can carry no more than 25 tonnes.
+contradictory	Every participant finished the course.	Two participants dropped out before the end of the course.
+contradictory	The material is electrically insulating.	The material conducts electricity well.
+compatible	The alloy's density is 7.8 g/cm3.	The alloy contains 12% chromium.
+compatible	The trial enrolled 240 patients.	The trial enrolled 240 patients, of whom 130 were women.
+compatible	The telescope detected 14 new exoplanets.	Two of the new exoplanets the telescope detected are Earth-sized.
+compatible	The battery retains over 80% of its capacity after 1000 cycles.	The battery retains 87% of its capacity after 1000 cycles.
+compatible	The river's flow peaked in April.	The river's flow peaked at 900 cubic metres per second.
+compatible	The compound inhibits bacterial growth.	The compound inhibits bacterial growth by blocking cell wall synthesis.
+compatible	The turbine produces up to 3 MW.	The turbine produced 2.4 MW on Tuesday.
+compatible	The survey covered 18 villages.	The survey found that most households in the villages use wood stoves.
+compatible	The pipeline stores results in Parquet files.	The pipeline's Parquet files are compressed with zstd.
+compatible	Patients on the drug slept longer.	Patients on the drug slept 42 minutes longer on average.
+compatible	The museum's roof was replaced in 2015.	The museum's heating system was replaced in 2017.
+compatible	The laser operates at 1064 nm.	The laser is pumped by diodes and operates at 1064 nm.
+different_scope	The drug lowered cholesterol by 18% in adults over 60.	The drug lowered cholesterol by 5% in children.
+different_scope	Water boils at 100 °C at sea level.	Water boils at 90 °C at an altitude of 3,000 m.
+different_scope	Wheat yields were 8 tonnes per hectare in France.	Wheat yields were 3 tonnes per hectare in Kazakhstan.
+different_scope	The model reaches 91% accuracy on chest X-rays.	The model reaches 64% accuracy on skin images.
+different_scope	In mice, the compound extended lifespan by 12%.	The compound had no effect on lifespan in fruit flies.
+different_scope	The sensor drifts 0.1% per year indoors.	Outdoors, the sensor drifts 2% per year.
+different_scope	Query latency is 12 ms on the production cluster.	Query latency is 85 ms on the staging cluster.
+different_scope	The steel's yield strength is 350 MPa at room temperature.	At 600 °C the steel's yield strength is 140 MPa.
+different_scope	Male birds weigh 1.4 kg on average.	Female birds weigh 1.1 kg on average.
+different_scope	Traffic fell by 30% on weekdays.	Traffic did not fall at weekends.
+different_scope	The bacteria are resistant to penicillin.	The bacteria are not resistant to vancomycin.
+different_scope	Unemployment was 4% in the northern region.	Unemployment was 9% in the southern region.
+conditional	The adhesive bonds within 10 seconds.	The adhesive bonds within 10 seconds only if the surface is dry.
+conditional	The alarm sounds when pressure exceeds 5 bar.	The alarm did not sound.
+conditional	The dam can withstand the flood.	The dam can withstand the flood provided the spillway gates are open.
+conditional	Replication continues during a node failure.	Replication stops during a node failure unless a quorum remains.
+conditional	The plant flowers every spring.	If winter temperatures stay above 10 °C, the plant does not flower in spring.
+conditional	The treatment is effective.	The treatment is effective when started within 48 hours of infection.
+conditional	The coating prevents corrosion.	As long as it is not scratched, the coating prevents corrosion.
+conditional	Failover takes 5 seconds.	Failover takes 5 seconds, assuming the replica is up to date.
+conditional	The rocket can reach orbit with a 2-tonne payload.	The rocket can reach orbit with a 2-tonne payload only when launched from the equator.
+conditional	The gel sets at room temperature.	Without the crosslinker, the gel does not set at room temperature.
+conditional	The vaccine must be kept frozen.	The vaccine can be kept at 5 °C if it is used within 30 days.
+conditional	Bookings can be cancelled for free.	Bookings can be cancelled for free unless the event is less than a week away.
+revised	The 2018 estimate put the reservoir at 40 million barrels.	The 2023 reassessment lowered the reservoir estimate to 28 million barrels.
+revised	The paper reported a 12% improvement.	In a published correction, the authors reduced the reported improvement to 7%.
+revised	The species was thought to be extinct.	The species was rediscovered in 2021 and is no longer considered extinct.
+revised	The guideline originally recommended 10 mg daily.	The updated guideline recommends 5 mg daily.
+revised	Release 2.1 required 8 GB of memory.	Since release 2.4, 4 GB of memory is enough.
+revised	The distance to the star was initially given as 430 light years.	New parallax data revise the distance to the star to 548 light years.
+revised	The suspected contamination was reported on Monday.	By Thursday the contamination report had been withdrawn.
+revised	The bridge was scheduled to open in May.	The bridge's opening has been postponed to September.
+revised	The incident was first blamed on a network fault.	The incident is now attributed to an expired certificate.
+revised	The first count gave 312 votes.	After the recount the total was 309 votes.
+revised	The trial's primary endpoint used to be survival at one year.	The trial's primary endpoint was changed to survival at two years.
+revised	Pluto was classified as a planet until 2006.	Pluto is now classified as a dwarf planet.
+insufficient	The alloy's density is 7.8 g/cm3.	The trial enrolled 240 patients.
+insufficient	The results look promising.	The compound reduced tumour size by 30%.
+insufficient	The committee met on Tuesday.	The reservoir is 80% full.
+insufficient	Some samples behaved differently.	Sample 7 cracked at 300 °C.
+insufficient	The telescope's mirror is 8.2 m wide.	The telescope detected 14 new exoplanets.
+insufficient	Performance is better now.	The turbine produces up to 3 MW.
+insufficient	The enzyme was purified from yeast.	The yeast was bought from a commercial supplier in Lyon.
+insufficient	The nurse recorded the dose at 14:00.	The pharmacy closes at 18:00.
+insufficient	The company was founded in 1998.	The company's sensors drift 0.1% per year.
+insufficient	There were problems with the second batch.	The second batch was shipped on 4 March.
+insufficient	The survey covered 18 villages.	The bridge has a load limit of 40 tonnes.
+insufficient	Further work is needed.	The model reaches 91% accuracy on chest X-rays.

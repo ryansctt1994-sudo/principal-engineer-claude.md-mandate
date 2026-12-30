@@ -1,0 +1,7 @@
+# Frozen retrieval diagnostic — one local cycle
+Corpus: exact v0.2 Markdown cards only in KNOWLEDGE, PATTERNS, SKILLS, EXPERIENCE, FRONTIER; no new v0.3 files or example/test outputs. Copy those cards as a frozen corpus for reproduction; qrels chosen by author from v0.2 before execution. Twenty query topics with partial manual relevance sets and six no-record controls. Not independently blind or exhaustive relevance judgments; no answer generation. Query author knows the corpus. 
+Methods fixed before scoring:
+- lexical BM25-style ranking on lowercased alphanumeric tokens with a fixed simple stop-word list, no stemming, k1=1.2, b=.75, only positive matches;
+- character trigram cosine retrieval on every document's first 320 characters (header/title/trigger/initial text), plus reciprocal rank fusion of the lexical and header rankings, k=60, absent record contributes zero; deterministic filename tie-breaks. This is two lexical views, not semantic embedding retrieval.
+- Both truncated to top 5 for ranking. Also an illustrative abstention gate: top ranked document must match at least 2 distinct non-stopword query tokens across its complete text. Report false returns on all 6 no-record queries with and without gate, and recall loss from gating. A gate is not answer grounding; exact thresholds illustrative, no tuning.
+- Score macro Recall@5, MRR@5, hit@5, gated recall@5, per-query rankings and no-record false-return counts. No posthoc retuning, no claim of transfer. 

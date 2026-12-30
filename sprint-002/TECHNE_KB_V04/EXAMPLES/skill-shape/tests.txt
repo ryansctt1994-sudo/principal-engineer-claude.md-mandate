@@ -1,0 +1,8 @@
+test_all_cards (test_shape.Tests.test_all_cards) ... ok
+test_minimum (test_shape.Tests.test_minimum) ... ok
+test_negative_controls (test_shape.Tests.test_negative_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK

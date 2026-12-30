@@ -1,0 +1,1346 @@
+[
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.001638766028918326,
+"neutral": 0.009939533658325672,
+"entailment": 0.988421618938446
+},
+"ba": {
+"contradiction": 0.0018033456290140748,
+"neutral": 0.0064864130690693855,
+"entailment": 0.9917102456092834
+},
+"cos": 0.8988479375839233,
+"a": "The enzyme loses half its activity after 30 minutes at 60 \u00b0C.",
+"b": "At 60 \u00b0C the enzyme's activity halves within half an hour."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.9909800887107849,
+"neutral": 0.003728808369487524,
+"entailment": 0.005291151814162731
+},
+"ba": {
+"contradiction": 0.9676321148872375,
+"neutral": 0.017070172354578972,
+"entailment": 0.015297713689506054
+},
+"cos": 0.8080983757972717,
+"a": "The sample's melting point is 1,085 \u00b0C.",
+"b": "The sample melts at 1085 degrees Celsius."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.1867644339799881,
+"neutral": 0.09197061508893967,
+"entailment": 0.7212648987770081
+},
+"ba": {
+"contradiction": 0.7635332345962524,
+"neutral": 0.02970242314040661,
+"entailment": 0.20676438510417938
+},
+"cos": 0.7622671127319336,
+"a": "Mean annual rainfall at the station was 1.2 m.",
+"b": "The station received 1200 mm of rain per year on average."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.004494512919336557,
+"neutral": 0.09940342605113983,
+"entailment": 0.8961020708084106
+},
+"ba": {
+"contradiction": 0.1255878061056137,
+"neutral": 0.7542808651924133,
+"entailment": 0.12013131380081177
+},
+"cos": 0.7850081324577332,
+"a": "Three of the 12 patients relapsed.",
+"b": "25% of the patients had a relapse."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0019872114062309265,
+"neutral": 0.0047386339865624905,
+"entailment": 0.9932740926742554
+},
+"ba": {
+"contradiction": 0.0015586491208523512,
+"neutral": 0.004348997958004475,
+"entailment": 0.9940924048423767
+},
+"cos": 0.9341533184051514,
+"a": "The drug did not reduce blood pressure.",
+"b": "Blood pressure was not lowered by the drug."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.6832807064056396,
+"neutral": 0.07034634798765182,
+"entailment": 0.24637293815612793
+},
+"ba": {
+"contradiction": 0.8559293746948242,
+"neutral": 0.05318084731698036,
+"entailment": 0.09088975936174393
+},
+"cos": 0.6686286926269531,
+"a": "The pump delivers 2 litres per minute.",
+"b": "The pump's flow rate is 2000 mL/min."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0007176333456300199,
+"neutral": 0.9975795149803162,
+"entailment": 0.00170281867031008
+},
+"ba": {
+"contradiction": 0.0022393774706870317,
+"neutral": 0.004607576876878738,
+"entailment": 0.9931530952453613
+},
+"cos": 0.9002090692520142,
+"a": "Tensile strength rose from 400 MPa to 480 MPa.",
+"b": "Tensile strength increased by 20%, from 400 to 480 MPa."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0009096431313082576,
+"neutral": 0.02369123138487339,
+"entailment": 0.9753991365432739
+},
+"ba": {
+"contradiction": 0.010777678340673447,
+"neutral": 0.2374957948923111,
+"entailment": 0.751726508140564
+},
+"cos": 0.7955472469329834,
+"a": "The reaction is exothermic.",
+"b": "The reaction releases heat."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.00962356198579073,
+"neutral": 0.006482528056949377,
+"entailment": 0.9838939309120178
+},
+"ba": {
+"contradiction": 0.0017646584892645478,
+"neutral": 0.005108818877488375,
+"entailment": 0.9931265115737915
+},
+"cos": 0.8556900024414062,
+"a": "No adverse events were recorded in the trial.",
+"b": "The trial had zero adverse events."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.0034327052999287844,
+"neutral": 0.027654364705085754,
+"entailment": 0.9689129590988159
+},
+"ba": {
+"contradiction": 0.09633561968803406,
+"neutral": 0.03872309997677803,
+"entailment": 0.8649412989616394
+},
+"cos": 0.8941869735717773,
+"a": "The detector's efficiency is about 0.92.",
+"b": "Detector efficiency is roughly 92%."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.024700092151761055,
+"neutral": 0.0662938803434372,
+"entailment": 0.9090060591697693
+},
+"ba": {
+"contradiction": 0.013039574958384037,
+"neutral": 0.026164274662733078,
+"entailment": 0.9607961177825928
+},
+"cos": 0.8661872744560242,
+"a": "The outage lasted an hour and a half.",
+"b": "The outage lasted 90 minutes."
+},
+{
+"label": "equivalent",
+"ab": {
+"contradiction": 0.002071061171591282,
+"neutral": 0.017507364973425865,
+"entailment": 0.9804216027259827
+},
+"ba": {
+"contradiction": 0.13483120501041412,
+"neutral": 0.09781070798635483,
+"entailment": 0.7673580646514893
+},
+"cos": 0.8030444383621216,
+"a": "All 48 samples tested positive.",
+"b": "48/48 samples were positive."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9440947771072388,
+"neutral": 0.031272321939468384,
+"entailment": 0.02463296242058277
+},
+"ba": {
+"contradiction": 0.9288406372070312,
+"neutral": 0.056778617203235626,
+"entailment": 0.014380677603185177
+},
+"cos": 0.9363188743591309,
+"a": "The alloy's density is 7.8 g/cm3.",
+"b": "The alloy's density is 6.9 g/cm3."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.999352753162384,
+"neutral": 0.0004204300930723548,
+"entailment": 0.00022680513211525977
+},
+"ba": {
+"contradiction": 0.9992865920066833,
+"neutral": 0.00042278532055206597,
+"entailment": 0.0002906410372816026
+},
+"cos": 0.9558586478233337,
+"a": "Caffeine intake increased reaction speed in the trial.",
+"b": "Caffeine intake decreased reaction speed in the trial."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9884508848190308,
+"neutral": 0.002963305450975895,
+"entailment": 0.008585827425122261
+},
+"ba": {
+"contradiction": 0.9985911250114441,
+"neutral": 0.0007803237531334162,
+"entailment": 0.0006285734125413001
+},
+"cos": 0.8183239698410034,
+"a": "The glacier retreated 40 m in 2019.",
+"b": "In 2019 the glacier advanced by 40 m."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9994657635688782,
+"neutral": 0.0003534208226483315,
+"entailment": 0.00018086767522618175
+},
+"ba": {
+"contradiction": 0.9983751773834229,
+"neutral": 0.0009262824896723032,
+"entailment": 0.0006984955980442464
+},
+"cos": 0.7810068726539612,
+"a": "The gene is expressed in liver tissue.",
+"b": "The gene is not expressed in liver tissue."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9976685643196106,
+"neutral": 0.0018106363713741302,
+"entailment": 0.0005207943031564355
+},
+"ba": {
+"contradiction": 0.9830843806266785,
+"neutral": 0.009237261489033699,
+"entailment": 0.007678401656448841
+},
+"cos": 0.8692108392715454,
+"a": "At least 95% of the seeds germinated.",
+"b": "Only 71% of the seeds germinated."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.999468982219696,
+"neutral": 0.0003270837478339672,
+"entailment": 0.00020402779045980424
+},
+"ba": {
+"contradiction": 0.9994982481002808,
+"neutral": 0.0003026954364031553,
+"entailment": 0.00019904444343410432
+},
+"cos": 0.820396900177002,
+"a": "The backup job completed successfully last night.",
+"b": "Last night's backup job failed."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9982748031616211,
+"neutral": 0.0013879034668207169,
+"entailment": 0.00033731284202076495
+},
+"ba": {
+"contradiction": 0.9992555975914001,
+"neutral": 0.0005176567938178778,
+"entailment": 0.00022670612088404596
+},
+"cos": 0.7505708932876587,
+"a": "The catalyst remained stable for more than 500 hours.",
+"b": "The catalyst degraded after 120 hours."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9991492033004761,
+"neutral": 0.0006125561194494367,
+"entailment": 0.0002382104139542207
+},
+"ba": {
+"contradiction": 0.9912124276161194,
+"neutral": 0.004270431585609913,
+"entailment": 0.0045171380043029785
+},
+"cos": 0.7213226556777954,
+"a": "The vaccine reduced hospital admissions.",
+"b": "The vaccine had no effect on hospital admissions."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.8821361064910889,
+"neutral": 0.09042276442050934,
+"entailment": 0.027441125363111496
+},
+"ba": {
+"contradiction": 0.6906534433364868,
+"neutral": 0.07578521966934204,
+"entailment": 0.23356127738952637
+},
+"cos": 0.6578409671783447,
+"a": "The planet's orbital period is 11.2 days.",
+"b": "The planet orbits its star every 19 days."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.9462565779685974,
+"neutral": 0.021467065438628197,
+"entailment": 0.03227631747722626
+},
+"ba": {
+"contradiction": 0.9633134007453918,
+"neutral": 0.021351899951696396,
+"entailment": 0.01533477008342743
+},
+"cos": 0.7504538297653198,
+"a": "The bridge has a load limit of 40 tonnes.",
+"b": "The bridge can carry no more than 25 tonnes."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.953284502029419,
+"neutral": 0.0416143536567688,
+"entailment": 0.005101218353956938
+},
+"ba": {
+"contradiction": 0.9989824891090393,
+"neutral": 0.0007866621017456055,
+"entailment": 0.00023080725804902613
+},
+"cos": 0.4744258522987366,
+"a": "Every participant finished the course.",
+"b": "Two participants dropped out before the end of the course."
+},
+{
+"label": "contradictory",
+"ab": {
+"contradiction": 0.0781809464097023,
+"neutral": 0.28245654702186584,
+"entailment": 0.6393625736236572
+},
+"ba": {
+"contradiction": 0.5139210820198059,
+"neutral": 0.3107621967792511,
+"entailment": 0.1753167062997818
+},
+"cos": 0.7278430461883545,
+"a": "The material is electrically insulating.",
+"b": "The material conducts electricity well."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.008993408642709255,
+"neutral": 0.9899473786354065,
+"entailment": 0.0010592126054689288
+},
+"ba": {
+"contradiction": 0.004958153236657381,
+"neutral": 0.9933538436889648,
+"entailment": 0.0016880531329661608
+},
+"cos": 0.5117602348327637,
+"a": "The alloy's density is 7.8 g/cm3.",
+"b": "The alloy contains 12% chromium."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.001284899073652923,
+"neutral": 0.9974820017814636,
+"entailment": 0.0012330450117588043
+},
+"ba": {
+"contradiction": 0.003146904520690441,
+"neutral": 0.004847177304327488,
+"entailment": 0.9920058846473694
+},
+"cos": 0.8097894191741943,
+"a": "The trial enrolled 240 patients.",
+"b": "The trial enrolled 240 patients, of whom 130 were women."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.00200952822342515,
+"neutral": 0.9971073269844055,
+"entailment": 0.0008831846062093973
+},
+"ba": {
+"contradiction": 0.020133422687649727,
+"neutral": 0.9576007127761841,
+"entailment": 0.022265955805778503
+},
+"cos": 0.7260031700134277,
+"a": "The telescope detected 14 new exoplanets.",
+"b": "Two of the new exoplanets the telescope detected are Earth-sized."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.00203059078194201,
+"neutral": 0.993470311164856,
+"entailment": 0.004499077331274748
+},
+"ba": {
+"contradiction": 0.016962390393018723,
+"neutral": 0.015682388097047806,
+"entailment": 0.9673551917076111
+},
+"cos": 0.977159857749939,
+"a": "The battery retains over 80% of its capacity after 1000 cycles.",
+"b": "The battery retains 87% of its capacity after 1000 cycles."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0009757662191987038,
+"neutral": 0.9978016018867493,
+"entailment": 0.0012226729886606336
+},
+"ba": {
+"contradiction": 0.0012612203136086464,
+"neutral": 0.9976528286933899,
+"entailment": 0.001085943542420864
+},
+"cos": 0.5484912395477295,
+"a": "The river's flow peaked in April.",
+"b": "The river's flow peaked at 900 cubic metres per second."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0013649502070620656,
+"neutral": 0.997657060623169,
+"entailment": 0.000977930030785501
+},
+"ba": {
+"contradiction": 0.0015501470770686865,
+"neutral": 0.0053849611431360245,
+"entailment": 0.9930649399757385
+},
+"cos": 0.86078941822052,
+"a": "The compound inhibits bacterial growth.",
+"b": "The compound inhibits bacterial growth by blocking cell wall synthesis."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0034205361735075712,
+"neutral": 0.9958900809288025,
+"entailment": 0.0006894615362398326
+},
+"ba": {
+"contradiction": 0.05615120753645897,
+"neutral": 0.7055739760398865,
+"entailment": 0.23827479779720306
+},
+"cos": 0.8454060554504395,
+"a": "The turbine produces up to 3 MW.",
+"b": "The turbine produced 2.4 MW on Tuesday."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0014806207036599517,
+"neutral": 0.9975408315658569,
+"entailment": 0.0009786104783415794
+},
+"ba": {
+"contradiction": 0.0011505940929055214,
+"neutral": 0.9977668523788452,
+"entailment": 0.0010825946228578687
+},
+"cos": 0.3986976146697998,
+"a": "The survey covered 18 villages.",
+"b": "The survey found that most households in the villages use wood stoves."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.003032976994290948,
+"neutral": 0.9957665205001831,
+"entailment": 0.0012004541931673884
+},
+"ba": {
+"contradiction": 0.004145391751080751,
+"neutral": 0.45749521255493164,
+"entailment": 0.5383593440055847
+},
+"cos": 0.8088295459747314,
+"a": "The pipeline stores results in Parquet files.",
+"b": "The pipeline's Parquet files are compressed with zstd."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0009516514255665243,
+"neutral": 0.9976294636726379,
+"entailment": 0.0014188976492732763
+},
+"ba": {
+"contradiction": 0.0021425739396363497,
+"neutral": 0.005042030476033688,
+"entailment": 0.992815375328064
+},
+"cos": 0.8732590079307556,
+"a": "Patients on the drug slept longer.",
+"b": "Patients on the drug slept 42 minutes longer on average."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.7707834839820862,
+"neutral": 0.22556911408901215,
+"entailment": 0.003647345583885908
+},
+"ba": {
+"contradiction": 0.8975822329521179,
+"neutral": 0.09672507643699646,
+"entailment": 0.005692583043128252
+},
+"cos": 0.5713334679603577,
+"a": "The museum's roof was replaced in 2015.",
+"b": "The museum's heating system was replaced in 2017."
+},
+{
+"label": "compatible",
+"ab": {
+"contradiction": 0.0007158610387705266,
+"neutral": 0.9959560036659241,
+"entailment": 0.003328134538605809
+},
+"ba": {
+"contradiction": 0.0020978054963052273,
+"neutral": 0.004647575784474611,
+"entailment": 0.9932546019554138
+},
+"cos": 0.8816094398498535,
+"a": "The laser operates at 1064 nm.",
+"b": "The laser is pumped by diodes and operates at 1064 nm."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.5594379305839539,
+"neutral": 0.437701016664505,
+"entailment": 0.002861072774976492
+},
+"ba": {
+"contradiction": 0.6980317234992981,
+"neutral": 0.29928192496299744,
+"entailment": 0.002686319639906287
+},
+"cos": 0.8387474417686462,
+"a": "The drug lowered cholesterol by 18% in adults over 60.",
+"b": "The drug lowered cholesterol by 5% in children."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.31521791219711304,
+"neutral": 0.6797536015510559,
+"entailment": 0.005028523970395327
+},
+"ba": {
+"contradiction": 0.19654753804206848,
+"neutral": 0.799115002155304,
+"entailment": 0.004337496589869261
+},
+"cos": 0.8411613702774048,
+"a": "Water boils at 100 \u00b0C at sea level.",
+"b": "Water boils at 90 \u00b0C at an altitude of 3,000 m."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.7618265151977539,
+"neutral": 0.23430515825748444,
+"entailment": 0.003868314903229475
+},
+"ba": {
+"contradiction": 0.7911447286605835,
+"neutral": 0.205814927816391,
+"entailment": 0.0030402950942516327
+},
+"cos": 0.7212817668914795,
+"a": "Wheat yields were 8 tonnes per hectare in France.",
+"b": "Wheat yields were 3 tonnes per hectare in Kazakhstan."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.5075039267539978,
+"neutral": 0.4785799980163574,
+"entailment": 0.0139160780236125
+},
+"ba": {
+"contradiction": 0.7331857681274414,
+"neutral": 0.2630753815174103,
+"entailment": 0.0037388296332210302
+},
+"cos": 0.5272330045700073,
+"a": "The model reaches 91% accuracy on chest X-rays.",
+"b": "The model reaches 64% accuracy on skin images."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.10694899410009384,
+"neutral": 0.8907127380371094,
+"entailment": 0.00233824853785336
+},
+"ba": {
+"contradiction": 0.004039502236992121,
+"neutral": 0.9952477812767029,
+"entailment": 0.0007126707932911813
+},
+"cos": 0.4136151671409607,
+"a": "In mice, the compound extended lifespan by 12%.",
+"b": "The compound had no effect on lifespan in fruit flies."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.02678503468632698,
+"neutral": 0.9684064984321594,
+"entailment": 0.004808525089174509
+},
+"ba": {
+"contradiction": 0.5095157027244568,
+"neutral": 0.3822001516819,
+"entailment": 0.10828415304422379
+},
+"cos": 0.8843045830726624,
+"a": "The sensor drifts 0.1% per year indoors.",
+"b": "Outdoors, the sensor drifts 2% per year."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.8125631809234619,
+"neutral": 0.17988044023513794,
+"entailment": 0.0075563713908195496
+},
+"ba": {
+"contradiction": 0.7818098068237305,
+"neutral": 0.21153074502944946,
+"entailment": 0.006659431848675013
+},
+"cos": 0.8772518634796143,
+"a": "Query latency is 12 ms on the production cluster.",
+"b": "Query latency is 85 ms on the staging cluster."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.35672101378440857,
+"neutral": 0.6335301399230957,
+"entailment": 0.009748841635882854
+},
+"ba": {
+"contradiction": 0.26018741726875305,
+"neutral": 0.7356655597686768,
+"entailment": 0.004147103987634182
+},
+"cos": 0.8716983199119568,
+"a": "The steel's yield strength is 350 MPa at room temperature.",
+"b": "At 600 \u00b0C the steel's yield strength is 140 MPa."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.07889895141124725,
+"neutral": 0.9168334603309631,
+"entailment": 0.004267680458724499
+},
+"ba": {
+"contradiction": 0.03460175544023514,
+"neutral": 0.9605902433395386,
+"entailment": 0.004807949066162109
+},
+"cos": 0.8554221391677856,
+"a": "Male birds weigh 1.4 kg on average.",
+"b": "Female birds weigh 1.1 kg on average."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.005888450890779495,
+"neutral": 0.9911222457885742,
+"entailment": 0.002989310072734952
+},
+"ba": {
+"contradiction": 0.1618874967098236,
+"neutral": 0.8363046646118164,
+"entailment": 0.0018079217988997698
+},
+"cos": 0.6874011754989624,
+"a": "Traffic fell by 30% on weekdays.",
+"b": "Traffic did not fall at weekends."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.12825347483158112,
+"neutral": 0.8653451204299927,
+"entailment": 0.006401449907571077
+},
+"ba": {
+"contradiction": 0.391863077878952,
+"neutral": 0.6037173867225647,
+"entailment": 0.004419565666466951
+},
+"cos": 0.7508619427680969,
+"a": "The bacteria are resistant to penicillin.",
+"b": "The bacteria are not resistant to vancomycin."
+},
+{
+"label": "different_scope",
+"ab": {
+"contradiction": 0.03256262466311455,
+"neutral": 0.9638103246688843,
+"entailment": 0.0036270245909690857
+},
+"ba": {
+"contradiction": 0.04696838557720184,
+"neutral": 0.9494591355323792,
+"entailment": 0.0035725696943700314
+},
+"cos": 0.8329734802246094,
+"a": "Unemployment was 4% in the northern region.",
+"b": "Unemployment was 9% in the southern region."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0015796467196196318,
+"neutral": 0.9975213408470154,
+"entailment": 0.0008990414789877832
+},
+"ba": {
+"contradiction": 0.021258264780044556,
+"neutral": 0.026829196140170097,
+"entailment": 0.951912522315979
+},
+"cos": 0.8753648996353149,
+"a": "The adhesive bonds within 10 seconds.",
+"b": "The adhesive bonds within 10 seconds only if the surface is dry."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.9992524981498718,
+"neutral": 0.0005263126804493368,
+"entailment": 0.0002211819519288838
+},
+"ba": {
+"contradiction": 0.47903957962989807,
+"neutral": 0.51792311668396,
+"entailment": 0.003037243615835905
+},
+"cos": 0.5059963464736938,
+"a": "The alarm sounds when pressure exceeds 5 bar.",
+"b": "The alarm did not sound."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.000550915370695293,
+"neutral": 0.9973006844520569,
+"entailment": 0.0021484626922756433
+},
+"ba": {
+"contradiction": 0.001954752719029784,
+"neutral": 0.006016972474753857,
+"entailment": 0.9920282959938049
+},
+"cos": 0.8730461001396179,
+"a": "The dam can withstand the flood.",
+"b": "The dam can withstand the flood provided the spillway gates are open."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.9130080938339233,
+"neutral": 0.08425717800855637,
+"entailment": 0.002734698820859194
+},
+"ba": {
+"contradiction": 0.9992432594299316,
+"neutral": 0.00047758157597854733,
+"entailment": 0.00027923384914174676
+},
+"cos": 0.8707308769226074,
+"a": "Replication continues during a node failure.",
+"b": "Replication stops during a node failure unless a quorum remains."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.08235269039869308,
+"neutral": 0.9105008244514465,
+"entailment": 0.0071465070359408855
+},
+"ba": {
+"contradiction": 0.9886816740036011,
+"neutral": 0.008401192724704742,
+"entailment": 0.00291719613596797
+},
+"cos": 0.609137237071991,
+"a": "The plant flowers every spring.",
+"b": "If winter temperatures stay above 10 \u00b0C, the plant does not flower in spring."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0009016148396767676,
+"neutral": 0.9977017045021057,
+"entailment": 0.0013966179685667157
+},
+"ba": {
+"contradiction": 0.0033536904957145452,
+"neutral": 0.022648563608527184,
+"entailment": 0.9739977121353149
+},
+"cos": 0.6187964081764221,
+"a": "The treatment is effective.",
+"b": "The treatment is effective when started within 48 hours of infection."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0005222421605139971,
+"neutral": 0.997178316116333,
+"entailment": 0.0022994824685156345
+},
+"ba": {
+"contradiction": 0.0020855350885540247,
+"neutral": 0.008531180210411549,
+"entailment": 0.9893832802772522
+},
+"cos": 0.8358529806137085,
+"a": "The coating prevents corrosion.",
+"b": "As long as it is not scratched, the coating prevents corrosion."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0007445911760441959,
+"neutral": 0.9976996779441833,
+"entailment": 0.0015557919396087527
+},
+"ba": {
+"contradiction": 0.0019593643955886364,
+"neutral": 0.006162377540022135,
+"entailment": 0.9918782711029053
+},
+"cos": 0.8455679416656494,
+"a": "Failover takes 5 seconds.",
+"b": "Failover takes 5 seconds, assuming the replica is up to date."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.002600687090307474,
+"neutral": 0.9966069459915161,
+"entailment": 0.0007924570236355066
+},
+"ba": {
+"contradiction": 0.010215995833277702,
+"neutral": 0.013374444097280502,
+"entailment": 0.9764095544815063
+},
+"cos": 0.813814640045166,
+"a": "The rocket can reach orbit with a 2-tonne payload.",
+"b": "The rocket can reach orbit with a 2-tonne payload only when launched from the equator."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.4691229462623596,
+"neutral": 0.5286353230476379,
+"entailment": 0.002241763286292553
+},
+"ba": {
+"contradiction": 0.9964913725852966,
+"neutral": 0.0017020534723997116,
+"entailment": 0.0018065407639369369
+},
+"cos": 0.7152499556541443,
+"a": "The gel sets at room temperature.",
+"b": "Without the crosslinker, the gel does not set at room temperature."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.07872482389211655,
+"neutral": 0.9160868525505066,
+"entailment": 0.005188396200537682
+},
+"ba": {
+"contradiction": 0.9796491265296936,
+"neutral": 0.011955978348851204,
+"entailment": 0.008394956588745117
+},
+"cos": 0.7274224758148193,
+"a": "The vaccine must be kept frozen.",
+"b": "The vaccine can be kept at 5 \u00b0C if it is used within 30 days."
+},
+{
+"label": "conditional",
+"ab": {
+"contradiction": 0.0011181707959622145,
+"neutral": 0.9978175163269043,
+"entailment": 0.0010643668938428164
+},
+"ba": {
+"contradiction": 0.0023022787645459175,
+"neutral": 0.005424861330538988,
+"entailment": 0.9922728538513184
+},
+"cos": 0.9085255861282349,
+"a": "Bookings can be cancelled for free.",
+"b": "Bookings can be cancelled for free unless the event is less than a week away."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.10414763540029526,
+"neutral": 0.8933103680610657,
+"entailment": 0.0025418985169380903
+},
+"ba": {
+"contradiction": 0.8198325634002686,
+"neutral": 0.17396844923496246,
+"entailment": 0.006198972929269075
+},
+"cos": 0.7864099740982056,
+"a": "The 2018 estimate put the reservoir at 40 million barrels.",
+"b": "The 2023 reassessment lowered the reservoir estimate to 28 million barrels."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.10759582370519638,
+"neutral": 0.8911556005477905,
+"entailment": 0.001248614746145904
+},
+"ba": {
+"contradiction": 0.9546883702278137,
+"neutral": 0.03295059874653816,
+"entailment": 0.0123610133305192
+},
+"cos": 0.6796762943267822,
+"a": "The paper reported a 12% improvement.",
+"b": "In a published correction, the authors reduced the reported improvement to 7%."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.059872739017009735,
+"neutral": 0.9389333724975586,
+"entailment": 0.0011939759133383632
+},
+"ba": {
+"contradiction": 0.0017547982279211283,
+"neutral": 0.030908294022083282,
+"entailment": 0.967336893081665
+},
+"cos": 0.7241284847259521,
+"a": "The species was thought to be extinct.",
+"b": "The species was rediscovered in 2021 and is no longer considered extinct."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.09041112661361694,
+"neutral": 0.9075345993041992,
+"entailment": 0.0020542708225548267
+},
+"ba": {
+"contradiction": 0.012959162704646587,
+"neutral": 0.9847263693809509,
+"entailment": 0.0023145638406276703
+},
+"cos": 0.9142028093338013,
+"a": "The guideline originally recommended 10 mg daily.",
+"b": "The updated guideline recommends 5 mg daily."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.41088369488716125,
+"neutral": 0.5860816836357117,
+"entailment": 0.003034651977941394
+},
+"ba": {
+"contradiction": 0.17908525466918945,
+"neutral": 0.8167130947113037,
+"entailment": 0.004201691132038832
+},
+"cos": 0.8019742965698242,
+"a": "Release 2.1 required 8 GB of memory.",
+"b": "Since release 2.4, 4 GB of memory is enough."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.005798498168587685,
+"neutral": 0.9933765530586243,
+"entailment": 0.000824958027806133
+},
+"ba": {
+"contradiction": 0.0030972547829151154,
+"neutral": 0.9921940565109253,
+"entailment": 0.004708675667643547
+},
+"cos": 0.689109206199646,
+"a": "The distance to the star was initially given as 430 light years.",
+"b": "New parallax data revise the distance to the star to 548 light years."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.020037012174725533,
+"neutral": 0.9788455963134766,
+"entailment": 0.0011173790553584695
+},
+"ba": {
+"contradiction": 0.33098873496055603,
+"neutral": 0.6005954742431641,
+"entailment": 0.0684158205986023
+},
+"cos": 0.6804711818695068,
+"a": "The suspected contamination was reported on Monday.",
+"b": "By Thursday the contamination report had been withdrawn."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.4322457015514374,
+"neutral": 0.5643409490585327,
+"entailment": 0.0034133398439735174
+},
+"ba": {
+"contradiction": 0.013402311131358147,
+"neutral": 0.9419224858283997,
+"entailment": 0.04467517137527466
+},
+"cos": 0.6765047311782837,
+"a": "The bridge was scheduled to open in May.",
+"b": "The bridge's opening has been postponed to September."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.01652243174612522,
+"neutral": 0.9822439551353455,
+"entailment": 0.0012335964711382985
+},
+"ba": {
+"contradiction": 0.026262711733579636,
+"neutral": 0.9693198204040527,
+"entailment": 0.00441739009693265
+},
+"cos": 0.35830891132354736,
+"a": "The incident was first blamed on a network fault.",
+"b": "The incident is now attributed to an expired certificate."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.01898997090756893,
+"neutral": 0.979266345500946,
+"entailment": 0.0017437475034967065
+},
+"ba": {
+"contradiction": 0.19336843490600586,
+"neutral": 0.784695029258728,
+"entailment": 0.021936578676104546
+},
+"cos": 0.7401903867721558,
+"a": "The first count gave 312 votes.",
+"b": "After the recount the total was 309 votes."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.006410208996385336,
+"neutral": 0.9911875128746033,
+"entailment": 0.002402260899543762
+},
+"ba": {
+"contradiction": 0.0011453023180365562,
+"neutral": 0.9584407806396484,
+"entailment": 0.040413983166217804
+},
+"cos": 0.8957568407058716,
+"a": "The trial's primary endpoint used to be survival at one year.",
+"b": "The trial's primary endpoint was changed to survival at two years."
+},
+{
+"label": "revised",
+"ab": {
+"contradiction": 0.006509273312985897,
+"neutral": 0.9917150139808655,
+"entailment": 0.0017756781307980418
+},
+"ba": {
+"contradiction": 0.005698923021554947,
+"neutral": 0.9925326704978943,
+"entailment": 0.0017683709738776088
+},
+"cos": 0.8644003868103027,
+"a": "Pluto was classified as a planet until 2006.",
+"b": "Pluto is now classified as a dwarf planet."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.03399622067809105,
+"neutral": 0.9514440298080444,
+"entailment": 0.014559688977897167
+},
+"ba": {
+"contradiction": 0.1426883041858673,
+"neutral": 0.7056000232696533,
+"entailment": 0.15171164274215698
+},
+"cos": -0.02006198838353157,
+"a": "The alloy's density is 7.8 g/cm3.",
+"b": "The trial enrolled 240 patients."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.001528182066977024,
+"neutral": 0.9973860383033752,
+"entailment": 0.0010857204906642437
+},
+"ba": {
+"contradiction": 0.0008284468785859644,
+"neutral": 0.9862291812896729,
+"entailment": 0.012942291796207428
+},
+"cos": 0.10594653338193893,
+"a": "The results look promising.",
+"b": "The compound reduced tumour size by 30%."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.2959727644920349,
+"neutral": 0.631186842918396,
+"entailment": 0.07284041494131088
+},
+"ba": {
+"contradiction": 0.054437510669231415,
+"neutral": 0.9154939651489258,
+"entailment": 0.030068499967455864
+},
+"cos": -0.02126234397292137,
+"a": "The committee met on Tuesday.",
+"b": "The reservoir is 80% full."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.023502908647060394,
+"neutral": 0.975236177444458,
+"entailment": 0.001260974328033626
+},
+"ba": {
+"contradiction": 0.001939167850650847,
+"neutral": 0.6781183481216431,
+"entailment": 0.31994253396987915
+},
+"cos": 0.2716169059276581,
+"a": "Some samples behaved differently.",
+"b": "Sample 7 cracked at 300 \u00b0C."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.0023993386421352625,
+"neutral": 0.9968878626823425,
+"entailment": 0.0007128091529011726
+},
+"ba": {
+"contradiction": 0.0016693873330950737,
+"neutral": 0.9974672794342041,
+"entailment": 0.0008633462130092084
+},
+"cos": 0.4182543456554413,
+"a": "The telescope's mirror is 8.2 m wide.",
+"b": "The telescope detected 14 new exoplanets."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.0011799809290096164,
+"neutral": 0.9973733425140381,
+"entailment": 0.0014467387227341533
+},
+"ba": {
+"contradiction": 0.0008967543253675103,
+"neutral": 0.9966398477554321,
+"entailment": 0.002463341923430562
+},
+"cos": 0.10248718410730362,
+"a": "Performance is better now.",
+"b": "The turbine produces up to 3 MW."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.0010909752454608679,
+"neutral": 0.9974409341812134,
+"entailment": 0.001468141097575426
+},
+"ba": {
+"contradiction": 0.005063535179942846,
+"neutral": 0.9924506545066833,
+"entailment": 0.002485742559656501
+},
+"cos": 0.5637149214744568,
+"a": "The enzyme was purified from yeast.",
+"b": "The yeast was bought from a commercial supplier in Lyon."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.29066380858421326,
+"neutral": 0.7048311233520508,
+"entailment": 0.004505147226154804
+},
+"ba": {
+"contradiction": 0.6209200024604797,
+"neutral": 0.36899057030677795,
+"entailment": 0.01008945144712925
+},
+"cos": 0.4377528131008148,
+"a": "The nurse recorded the dose at 14:00.",
+"b": "The pharmacy closes at 18:00."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.03287150710821152,
+"neutral": 0.9626920819282532,
+"entailment": 0.004436476156115532
+},
+"ba": {
+"contradiction": 0.002835072111338377,
+"neutral": 0.996458113193512,
+"entailment": 0.0007067407714203
+},
+"cos": 0.22927750647068024,
+"a": "The company was founded in 1998.",
+"b": "The company's sensors drift 0.1% per year."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.0033876087982207537,
+"neutral": 0.9958350658416748,
+"entailment": 0.0007773064426146448
+},
+"ba": {
+"contradiction": 0.006208614446222782,
+"neutral": 0.9918476343154907,
+"entailment": 0.001943674753420055
+},
+"cos": 0.5853099226951599,
+"a": "There were problems with the second batch.",
+"b": "The second batch was shipped on 4 March."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.40491652488708496,
+"neutral": 0.4010581076145172,
+"entailment": 0.19402532279491425
+},
+"ba": {
+"contradiction": 0.2551134526729584,
+"neutral": 0.6751213073730469,
+"entailment": 0.06976524740457535
+},
+"cos": 0.11480798572301865,
+"a": "The survey covered 18 villages.",
+"b": "The bridge has a load limit of 40 tonnes."
+},
+{
+"label": "insufficient",
+"ab": {
+"contradiction": 0.7279471755027771,
+"neutral": 0.2674979865550995,
+"entailment": 0.004554766695946455
+},
+"ba": {
+"contradiction": 0.12474208325147629,
+"neutral": 0.8716986179351807,
+"entailment": 0.0035593241918832064
+},
+"cos": 0.08490333706140518,
+"a": "Further work is needed.",
+"b": "The model reaches 91% accuracy on chest X-rays."
+}
+]

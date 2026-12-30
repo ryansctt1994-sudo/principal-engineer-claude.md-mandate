@@ -1,0 +1,176 @@
+[
+ {
+  "id": "P01",
+  "query": "Averages drift when my numbers are all near a billion and barely differ; I also want to combine results from several machines.",
+  "relevant": [
+   "KNOWLEDGE/numerical-stability.md",
+   "SKILLS/streaming-statistics/SKILL.md",
+   "EXPERIENCE/streaming.md"
+  ]
+ },
+ {
+  "id": "P02",
+  "query": "From one starting place in a network of links, what can I get to?",
+  "relevant": [
+   "KNOWLEDGE/graph-algorithms.md",
+   "EXPERIENCE/testing.md",
+   "PATTERNS/oracles.md"
+  ]
+ },
+ {
+  "id": "P03",
+  "query": "Two explanations both fit everything I have seen. What now?",
+  "relevant": [
+   "KNOWLEDGE/identifiability.md",
+   "EXPERIENCE/recovery.md",
+   "PATTERNS/counterexample-reasoning.md"
+  ]
+ },
+ {
+  "id": "P04",
+  "query": "Is it worth paying for another test before I commit, and when should I quit collecting?",
+  "relevant": [
+   "KNOWLEDGE/decision-value.md",
+   "SKILLS/decision-value/SKILL.md",
+   "EXPERIENCE/decision.md"
+  ]
+ },
+ {
+  "id": "P05",
+  "query": "My swinging-weight simulation gains speed out of nowhere over time.",
+  "relevant": [
+   "SKILLS/numerical-synthesis/SKILL.md",
+   "EXPERIENCE/numerics.md",
+   "KNOWLEDGE/numerical-stability.md"
+  ]
+ },
+ {
+  "id": "P06",
+  "query": "I want to swap how a first-come-first-served buffer is stored inside without callers noticing.",
+  "relevant": [
+   "KNOWLEDGE/contracts-and-invariants.md",
+   "PATTERNS/behavior-preserving-change.md",
+   "SKILLS/engineering-verification/SKILL.md"
+  ]
+ },
+ {
+  "id": "P07",
+  "query": "My program adds up a list wrongly when the same number appears twice; shrink the example for me.",
+  "relevant": [
+   "EXPERIENCE/failure-reduction.md",
+   "PATTERNS/hypothesis-debugging.md",
+   "SKILLS/systematic-debugging/SKILL.md"
+  ]
+ },
+ {
+  "id": "P08",
+  "query": "Pick appointments that do not clash so that I earn the most money.",
+  "relevant": [
+   "EXPERIENCE/weighted-scheduling.md",
+   "KNOWLEDGE/algorithmic-paradigms.md",
+   "SKILLS/algorithm-selection/SKILL.md"
+  ]
+ },
+ {
+  "id": "P09",
+  "query": "Both of my checkers catch everything. Can I still say which is better?",
+  "relevant": [
+   "EXPERIENCE/testing.md",
+   "SKILLS/engineering-verification/SKILL.md",
+   "PATTERNS/oracles.md"
+  ]
+ },
+ {
+  "id": "P10",
+  "query": "Comparing two feedback schemes where each step depends on the one before; can I treat the steps as separate samples?",
+  "relevant": [
+   "KNOWLEDGE/statistics.md",
+   "EXPERIENCE/recovery.md",
+   "SKILLS/sequential-recovery/SKILL.md"
+  ]
+ },
+ {
+  "id": "P11",
+  "query": "How do I tell whether my document lookup is any good?",
+  "relevant": [
+   "KNOWLEDGE/retrieval-evaluation.md",
+   "SKILLS/context-grounded-reasoning/SKILL.md"
+  ]
+ },
+ {
+  "id": "P12",
+  "query": "What should I pass along when someone else picks up my half-finished work?",
+  "relevant": [
+   "PATTERNS/context-packet.md",
+   "PATTERNS/selective-memory.md",
+   "SKILLS/context-grounded-reasoning/SKILL.md"
+  ]
+ },
+ {
+  "id": "P13",
+  "query": "Does asking the AI to double-check itself fix wrong answers?",
+  "relevant": [
+   "FRONTIER/feedback-grounded-refinement.md",
+   "PATTERNS/counterexample-reasoning.md"
+  ]
+ },
+ {
+  "id": "P14",
+  "query": "Change coordinates so that the structure of a system of equations becomes obvious.",
+  "relevant": [
+   "KNOWLEDGE/linear-algebra.md",
+   "KNOWLEDGE/numerical-stability.md"
+  ]
+ },
+ {
+  "id": "P15",
+  "query": "How much should two clues move my belief when one partly repeats the other?",
+  "relevant": [
+   "KNOWLEDGE/probability.md",
+   "KNOWLEDGE/identifiability.md"
+  ]
+ },
+ {
+  "id": "P16",
+  "query": "Fewer steps on paper but slower on the clock. Which number do I trust?",
+  "relevant": [
+   "PATTERNS/cost-model.md",
+   "EXPERIENCE/testing.md",
+   "KNOWLEDGE/optimization.md"
+  ]
+ },
+ {
+  "id": "P17",
+  "query": "Load the right how-to guide only when it is needed.",
+  "relevant": [
+   "FRONTIER/agent-skills.md",
+   "FRONTIER/procedural-memory.md",
+   "PATTERNS/selective-memory.md"
+  ]
+ },
+ {
+  "id": "P18",
+  "query": "Cheapest route when some roads pay you to use them.",
+  "relevant": [
+   "KNOWLEDGE/graph-algorithms.md",
+   "SKILLS/algorithm-selection/SKILL.md"
+  ]
+ },
+ {
+  "id": "P19",
+  "query": "Limiting the effect of wild readings makes my controller slow to react.",
+  "relevant": [
+   "SKILLS/sequential-recovery/SKILL.md",
+   "EXPERIENCE/recovery.md"
+  ]
+ },
+ {
+  "id": "P20",
+  "query": "Keep the general idea from a solved problem so that it helps with the next one.",
+  "relevant": [
+   "FRONTIER/concept-reuse.md",
+   "FRONTIER/procedural-memory.md",
+   "PATTERNS/selective-memory.md"
+  ]
+ }
+]

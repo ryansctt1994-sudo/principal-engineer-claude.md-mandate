@@ -1,0 +1,8 @@
+omnis_foundation_build-001 {"median_ms": 1.22, "p95_ms": 2.04}
+omnis_foundation_build-001 {"median_ms": 1.28, "p95_ms": 2.03}
+omnis_foundation_build-001 {"median_ms": 1.38, "p95_ms": 2.22}
+omnis_foundation_build-001 {"median_ms": 1.61, "p95_ms": 2.61}
+omnis_v2 {"median_ms": 1.28, "p95_ms": 1.88}
+omnis_v2 {"median_ms": 1.46, "p95_ms": 2.7}
+omnis_v2 {"median_ms": 1.51, "p95_ms": 2.38}
+omnis_v2 {"median_ms": 1.51, "p95_ms": 2.44}

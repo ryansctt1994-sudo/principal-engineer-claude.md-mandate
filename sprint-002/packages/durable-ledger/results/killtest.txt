@@ -1,0 +1,1 @@
+sqlite: 115 kills, 54018 entries, 54017 acknowledged, 0 lost, 0 duplicates from retries, 0 worker errors []

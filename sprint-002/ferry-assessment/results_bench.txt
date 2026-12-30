@@ -1,0 +1,33 @@
+record() in ms                                               median      p99
+   100 entries, signed, v0.5 Ed25519, original               530.96   673.89
+   100 entries, signed, v0.5 Ed25519, safe files             545.76   688.94
+   100 entries, signed, v0.5 Ed25519, SQLite                 565.94   676.71
+   100 entries, signed, fast Ed25519, original                 7.70     9.72
+   100 entries, signed, fast Ed25519, safe files               9.63    12.70
+   100 entries, signed, fast Ed25519, SQLite                   6.46     8.61
+   100 entries, unsigned, original                             2.57     4.80
+   100 entries, unsigned, safe files                           5.55    10.90
+   100 entries, unsigned, SQLite                               1.17     2.62
+  1000 entries, unsigned, original                            11.72    17.76
+  1000 entries, unsigned, safe files                          19.87    27.37
+  1000 entries, unsigned, SQLite                               1.11     2.66
+ 10000 entries, unsigned, original                           127.01   193.12
+ 10000 entries, unsigned, safe files                         204.67   258.32
+ 10000 entries, unsigned, SQLite                               1.32     3.42
+
+reading, ms (median)                last receipt  all entries    verify      MB  MB on disk
+   100 entries, original                 1.049         0.93      7.08     0.5         1.2
+   100 entries, safe files               1.738         1.72      8.30     0.5         1.2
+   100 entries, SQLite                   0.010         1.63      5.98     0.6         0.6
+  1000 entries, original                 5.323         5.09     43.40     2.0         5.1
+  1000 entries, safe files              12.920        11.45     51.81     2.0         5.1
+  1000 entries, SQLite                   0.018         9.25     36.64     2.5         2.5
+ 10000 entries, original                92.117        82.44    449.71    19.3        48.4
+ 10000 entries, safe files              88.040        83.59    349.80    19.3        48.4
+ 10000 entries, SQLite                   0.012        89.49    302.96    23.1        23.1
+
+records per second over 4 s, unsigned, starting from 100 entries (v0.5 left out: concurrent writers corrupt it)
+  safe files   1 writer(s):     102
+  safe files   4 writer(s):      93
+  SQLite       1 writer(s):    1018
+  SQLite       4 writer(s):     954

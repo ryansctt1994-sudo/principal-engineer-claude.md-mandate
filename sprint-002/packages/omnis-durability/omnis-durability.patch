@@ -1,0 +1,74 @@
+diff --git a/foundation/evidence.py b/foundation/evidence.py
+index 9580bf1..847798f 100644
+--- a/foundation/evidence.py
++++ b/foundation/evidence.py
+@@ -73,6 +73,7 @@ def fingerprint(value):
+ class Stage:
+     def __init__(self, path):
+         self.db = sqlite3.connect(path)
++        self.db.execute('PRAGMA synchronous=EXTRA')  # see Ledger.__init__ in omnis.py
+         self.db.execute('CREATE TABLE IF NOT EXISTS staged(kind TEXT, namespace TEXT, id TEXT, digest TEXT NOT NULL, body TEXT NOT NULL, recorded_at TEXT NOT NULL, PRIMARY KEY(kind,namespace,id))')
+ 
+         self.db.executescript("""CREATE TRIGGER IF NOT EXISTS staged_no_update BEFORE UPDATE ON staged
+diff --git a/foundation/omnis.py b/foundation/omnis.py
+index 0b785b9..c38859c 100644
+--- a/foundation/omnis.py
++++ b/foundation/omnis.py
+@@ -41,6 +41,9 @@ class Ledger:
+         self.db = sqlite3.connect(path)
+         self.db.row_factory = sqlite3.Row
+         try:
++            # The default (FULL) does not sync the directory after deleting the rollback
++            # journal, so a power cut can bring it back and undo a finished commit.
++            self.db.execute("PRAGMA synchronous=EXTRA")
+             # Refuse an unsupported database before creating any table in it. One read
+             # transaction keeps the version and table checks on a single snapshot.
+             self.db.execute("BEGIN")
+diff --git a/foundation/reaudit.py b/foundation/reaudit.py
+index 8a880ee..7153c40 100644
+--- a/foundation/reaudit.py
++++ b/foundation/reaudit.py
+@@ -33,6 +33,7 @@ class Journal:
+             raise ValueError('separate journal required')
+         self.stage = sqlite3.connect(source.as_uri() + '?mode=ro', uri=True)
+         self.db = sqlite3.connect(dest)
++        self.db.execute('PRAGMA synchronous=EXTRA')  # see Ledger.__init__ in omnis.py
+         self.db.executescript('''CREATE TABLE IF NOT EXISTS proposals(
+             seq INTEGER PRIMARY KEY, id TEXT UNIQUE NOT NULL, body TEXT NOT NULL,
+             recorded_at TEXT NOT NULL, previous TEXT NOT NULL, hash TEXT NOT NULL);
+diff --git a/foundation/test_durability.py b/foundation/test_durability.py
+new file mode 100644
+index 0000000..b86ab0d
+--- /dev/null
++++ b/foundation/test_durability.py
+@@ -0,0 +1,30 @@
++"""Every connection that commits must sync the directory after deleting its rollback journal.
++Without that a power cut can undo a commit that had already returned."""
++import tempfile
++import unittest
++from pathlib import Path
++from evidence import Stage
++from ledger_v2 import LedgerV2
++from omnis import Ledger
++from reaudit import Journal
++
++EXTRA = 3
++
++
++class Tests(unittest.TestCase):
++    def test_writers_use_synchronous_extra(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            d = Path(tmp)
++            makers = [('Ledger', lambda: Ledger(d/'a.db')), ('LedgerV2', lambda: LedgerV2(d/'b.db')),
++                      ('Stage', lambda: Stage(d/'c.db')), ('Journal', lambda: Journal(d/'c.db', d/'d.db'))]
++            for name, make in makers:
++                with self.subTest(name):
++                    store = make()
++                    try:
++                        self.assertEqual(store.db.execute('PRAGMA synchronous').fetchone()[0], EXTRA)
++                    finally:
++                        store.close()
++
++
++if __name__ == '__main__':
++    unittest.main()

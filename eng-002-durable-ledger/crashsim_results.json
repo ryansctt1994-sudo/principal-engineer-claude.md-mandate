@@ -1,0 +1,123 @@
+[
+ {
+  "config": "SQLite WAL, FULL (default)",
+  "model": "ordered",
+  "operations": 83,
+  "states": 246,
+  "failures": {}
+ },
+ {
+  "config": "SQLite WAL, FULL (default)",
+  "model": "reorder",
+  "operations": 83,
+  "states": 1759,
+  "failures": {}
+ },
+ {
+  "config": "SQLite DELETE, EXTRA",
+  "model": "ordered",
+  "operations": 147,
+  "states": 317,
+  "failures": {}
+ },
+ {
+  "config": "SQLite DELETE, EXTRA",
+  "model": "reorder",
+  "operations": 147,
+  "states": 2576,
+  "failures": {}
+ },
+ {
+  "config": "SQLite DELETE, FULL",
+  "model": "ordered",
+  "operations": 140,
+  "states": 323,
+  "failures": {
+   "durable": 6
+  }
+ },
+ {
+  "config": "SQLite DELETE, FULL",
+  "model": "reorder",
+  "operations": 140,
+  "states": 2582,
+  "failures": {
+   "durable": 6
+  }
+ },
+ {
+  "config": "control: SQLite WAL, NORMAL",
+  "model": "ordered",
+  "operations": 76,
+  "states": 555,
+  "failures": {
+   "durable": 317
+  }
+ },
+ {
+  "config": "control: SQLite WAL, NORMAL",
+  "model": "reorder",
+  "operations": 76,
+  "states": 2679,
+  "failures": {
+   "durable": 1252
+  }
+ },
+ {
+  "config": "control: SQLite DELETE, OFF",
+  "model": "ordered",
+  "operations": 105,
+  "states": 10925,
+  "failures": {
+   "opens": 4334,
+   "writable": 165,
+   "durable": 5615
+  }
+ },
+ {
+  "config": "control: SQLite DELETE, OFF",
+  "model": "reorder",
+  "operations": 105,
+  "states": 39557,
+  "failures": {
+   "opens": 26242,
+   "writable": 634,
+   "durable": 7813
+  }
+ },
+ {
+  "config": "Chronicle original",
+  "model": "ordered",
+  "operations": 25,
+  "states": 41,
+  "failures": {
+   "durable": 8
+  }
+ },
+ {
+  "config": "Chronicle original",
+  "model": "reorder",
+  "operations": 25,
+  "states": 117,
+  "failures": {
+   "opens": 50,
+   "durable": 8
+  }
+ },
+ {
+  "config": "Chronicle corrected",
+  "model": "ordered",
+  "operations": 26,
+  "states": 33,
+  "failures": {}
+ },
+ {
+  "config": "Chronicle corrected",
+  "model": "reorder",
+  "operations": 26,
+  "states": 109,
+  "failures": {
+   "opens": 50
+  }
+ }
+]

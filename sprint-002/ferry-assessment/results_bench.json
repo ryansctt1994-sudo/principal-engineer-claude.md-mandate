@@ -1,0 +1,284 @@
+{
+ "python": "3.13.18",
+ "sqlite": "3.55.0",
+ "record_ms": [
+  {
+   "entries": 100,
+   "signed": true,
+   "ed25519": "v0.5",
+   "store": "original",
+   "median": 530.9590959999468,
+   "p99": 673.8883139998961,
+   "rounds": 12
+  },
+  {
+   "entries": 100,
+   "signed": true,
+   "ed25519": "v0.5",
+   "store": "safe files",
+   "median": 545.7638995000025,
+   "p99": 688.937345000113,
+   "rounds": 12
+  },
+  {
+   "entries": 100,
+   "signed": true,
+   "ed25519": "v0.5",
+   "store": "SQLite",
+   "median": 565.9372874999917,
+   "p99": 676.714112999889,
+   "rounds": 12
+  },
+  {
+   "entries": 100,
+   "signed": true,
+   "ed25519": "fast",
+   "store": "original",
+   "median": 7.7006220000157555,
+   "p99": 9.716593000121065,
+   "rounds": 12
+  },
+  {
+   "entries": 100,
+   "signed": true,
+   "ed25519": "fast",
+   "store": "safe files",
+   "median": 9.626276499943742,
+   "p99": 12.702764999858118,
+   "rounds": 12
+  },
+  {
+   "entries": 100,
+   "signed": true,
+   "ed25519": "fast",
+   "store": "SQLite",
+   "median": 6.460807500047849,
+   "p99": 8.610424999915267,
+   "rounds": 12
+  },
+  {
+   "entries": 100,
+   "signed": false,
+   "ed25519": null,
+   "store": "original",
+   "median": 2.570663500023329,
+   "p99": 4.799506000153997,
+   "rounds": 150
+  },
+  {
+   "entries": 100,
+   "signed": false,
+   "ed25519": null,
+   "store": "safe files",
+   "median": 5.546302000084324,
+   "p99": 10.898362000034467,
+   "rounds": 150
+  },
+  {
+   "entries": 100,
+   "signed": false,
+   "ed25519": null,
+   "store": "SQLite",
+   "median": 1.1715254998989622,
+   "p99": 2.6166279999415565,
+   "rounds": 150
+  },
+  {
+   "entries": 1000,
+   "signed": false,
+   "ed25519": null,
+   "store": "original",
+   "median": 11.716472500097552,
+   "p99": 17.758922999973947,
+   "rounds": 60
+  },
+  {
+   "entries": 1000,
+   "signed": false,
+   "ed25519": null,
+   "store": "safe files",
+   "median": 19.871028000011393,
+   "p99": 27.367384999934075,
+   "rounds": 60
+  },
+  {
+   "entries": 1000,
+   "signed": false,
+   "ed25519": null,
+   "store": "SQLite",
+   "median": 1.1133740000559555,
+   "p99": 2.6586859999042645,
+   "rounds": 60
+  },
+  {
+   "entries": 10000,
+   "signed": false,
+   "ed25519": null,
+   "store": "original",
+   "median": 127.0096459998058,
+   "p99": 193.12328999967576,
+   "rounds": 25
+  },
+  {
+   "entries": 10000,
+   "signed": false,
+   "ed25519": null,
+   "store": "safe files",
+   "median": 204.67212099993048,
+   "p99": 258.31861699998626,
+   "rounds": 25
+  },
+  {
+   "entries": 10000,
+   "signed": false,
+   "ed25519": null,
+   "store": "SQLite",
+   "median": 1.321771000220906,
+   "p99": 3.419796000343922,
+   "rounds": 25
+  }
+ ],
+ "read_ms": [
+  {
+   "entries": 100,
+   "store": "original",
+   "last receipt of one file": 1.048982999918735,
+   "all entries": 0.9272810000311438,
+   "verify": 7.078934999981357
+  },
+  {
+   "entries": 100,
+   "store": "safe files",
+   "last receipt of one file": 1.737570999921445,
+   "all entries": 1.7245980000097916,
+   "verify": 8.295282000062798
+  },
+  {
+   "entries": 100,
+   "store": "SQLite",
+   "last receipt of one file": 0.010420000080557656,
+   "all entries": 1.626968999971723,
+   "verify": 5.977442000130395
+  },
+  {
+   "entries": 1000,
+   "store": "original",
+   "last receipt of one file": 5.323168999893824,
+   "all entries": 5.091259999971953,
+   "verify": 43.39578100007202
+  },
+  {
+   "entries": 1000,
+   "store": "safe files",
+   "last receipt of one file": 12.919529000100738,
+   "all entries": 11.447423999925377,
+   "verify": 51.80895699982102
+  },
+  {
+   "entries": 1000,
+   "store": "SQLite",
+   "last receipt of one file": 0.01791999989109172,
+   "all entries": 9.246435000022757,
+   "verify": 36.64318000005551
+  },
+  {
+   "entries": 10000,
+   "store": "original",
+   "last receipt of one file": 92.11722500003816,
+   "all entries": 82.44189700008064,
+   "verify": 449.7117609998895
+  },
+  {
+   "entries": 10000,
+   "store": "safe files",
+   "last receipt of one file": 88.03972800023985,
+   "all entries": 83.58835899980477,
+   "verify": 349.8014440001498
+  },
+  {
+   "entries": 10000,
+   "store": "SQLite",
+   "last receipt of one file": 0.012429999969754135,
+   "all entries": 89.49332700012746,
+   "verify": 302.96477000001687
+  }
+ ],
+ "throughput": [
+  {
+   "store": "safe files",
+   "writers": 1,
+   "per_second": 101.5
+  },
+  {
+   "store": "safe files",
+   "writers": 4,
+   "per_second": 93.0
+  },
+  {
+   "store": "SQLite",
+   "writers": 1,
+   "per_second": 1017.75
+  },
+  {
+   "store": "SQLite",
+   "writers": 4,
+   "per_second": 953.75
+  }
+ ],
+ "bytes": [
+  {
+   "entries": 100,
+   "store": "original",
+   "bytes": 475471,
+   "disk": 1204224
+  },
+  {
+   "entries": 100,
+   "store": "safe files",
+   "bytes": 475471,
+   "disk": 1208320
+  },
+  {
+   "entries": 100,
+   "store": "SQLite",
+   "bytes": 622592,
+   "disk": 622592
+  },
+  {
+   "entries": 1000,
+   "store": "original",
+   "bytes": 2030502,
+   "disk": 5111808
+  },
+  {
+   "entries": 1000,
+   "store": "safe files",
+   "bytes": 2030502,
+   "disk": 5115904
+  },
+  {
+   "entries": 1000,
+   "store": "SQLite",
+   "bytes": 2486272,
+   "disk": 2486272
+  },
+  {
+   "entries": 10000,
+   "store": "original",
+   "bytes": 19274753,
+   "disk": 48381952
+  },
+  {
+   "entries": 10000,
+   "store": "safe files",
+   "bytes": 19274753,
+   "disk": 48381952
+  },
+  {
+   "entries": 10000,
+   "store": "SQLite",
+   "bytes": 23085056,
+   "disk": 23085056
+  }
+ ]
+}

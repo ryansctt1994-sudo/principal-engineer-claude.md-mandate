@@ -1,0 +1,19 @@
+target                                       model      ops  states  failed  failed check
+omnis/ledger_v2 as published                 ordered    182     417       6  durable=6
+      first 'durable' failure: after operation 74: 1 steps had returned, 0 present
+omnis/ledger_v2 as published                 reorder    182    2939       6  durable=6
+      first 'durable' failure: after operation 74: 1 steps had returned, 0 present
+evidence.Stage as published                  ordered    182     392       6  durable=6
+      first 'durable' failure: after operation 68: 1 steps had returned, 0 present
+evidence.Stage as published                  reorder    182    2968       6  durable=6
+      first 'durable' failure: after operation 68: 1 steps had returned, 0 present
+reaudit.Journal as published                 ordered    220     469       8  durable=8
+      first 'durable' failure: after operation 68: 1 steps had returned, 0 present
+reaudit.Journal as published                 reorder    220    3564       8  durable=8
+      first 'durable' failure: after operation 68: 1 steps had returned, 0 present
+omnis/ledger_v2 patched                      ordered    192     411       0  
+omnis/ledger_v2 patched                      reorder    192    2933       0  
+evidence.Stage patched                       ordered    192     386       0  
+evidence.Stage patched                       reorder    192    2962       0  
+reaudit.Journal patched                      ordered    232     461       0  
+reaudit.Journal patched                      reorder    232    3556       0  

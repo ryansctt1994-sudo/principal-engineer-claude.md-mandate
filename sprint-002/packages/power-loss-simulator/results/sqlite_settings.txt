@@ -1,0 +1,34 @@
+target                                       model      ops  states  failed  failed check
+SQLite WAL, NORMAL                           ordered     60     373     211  durable=211
+      first 'durable' failure: after operation 20: 1 steps had returned, 0 present
+SQLite WAL, NORMAL                           reorder     60    1823    1085  durable=1085
+      first 'durable' failure: after operation 20: 1 steps had returned, 0 present
+SQLite WAL, FULL                             ordered     67     166       0  
+SQLite WAL, FULL                             reorder     67    1088       0  
+SQLite WAL, EXTRA                            ordered     67     166       0  
+SQLite WAL, EXTRA                            reorder     67    1088       0  
+SQLite DELETE, NORMAL                        ordered    108     230       6  durable=6
+      first 'durable' failure: after operation 25: 1 steps had returned, 0 present
+SQLite DELETE, NORMAL                        reorder    108    1880      40  durable=6, opens=34
+      first 'durable' failure: after operation 25: 1 steps had returned, 0 present
+      first 'opens' failure: after operation 18: DatabaseError: database disk image is malformed
+SQLite DELETE, FULL                          ordered    115     230       6  durable=6
+      first 'durable' failure: after operation 27: 1 steps had returned, 0 present
+SQLite DELETE, FULL                          reorder    115    1574       6  durable=6
+      first 'durable' failure: after operation 27: 1 steps had returned, 0 present
+SQLite DELETE, EXTRA                         ordered    122     224       0  
+SQLite DELETE, EXTRA                         reorder    122    1568       0  
+SQLite TRUNCATE, FULL                        ordered    116     218       0  
+SQLite TRUNCATE, FULL                        reorder    116    1575       0  
+SQLite PERSIST, FULL                         ordered    116     143       0  
+SQLite PERSIST, FULL                         reorder    116     955       0  
+SQLite DELETE, OFF                           ordered     80    6842    6094  durable=3805, opens=2289
+      first 'durable' failure: after operation 17: 1 steps had returned, 0 present
+      first 'opens' failure: after operation 3: DatabaseError: database disk image is malformed
+SQLite DELETE, OFF                           reorder     80   25619   20350  durable=6286, opens=14064
+      first 'durable' failure: after operation 17: 1 steps had returned, 0 present
+      first 'opens' failure: after operation 3: DatabaseError: database disk image is malformed
+SQLite, plain sqlite3.connect()              ordered    115     230       6  durable=6
+      first 'durable' failure: after operation 27: 1 steps had returned, 0 present
+SQLite, plain sqlite3.connect()              reorder    115    1574       6  durable=6
+      first 'durable' failure: after operation 27: 1 steps had returned, 0 present

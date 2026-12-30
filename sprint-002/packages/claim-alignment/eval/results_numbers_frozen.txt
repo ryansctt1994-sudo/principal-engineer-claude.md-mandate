@@ -1,0 +1,9 @@
+claimalign 0.1.0: 5170 of 20000 generated pairs wrong (26%)
+  2372  should be compatible     was different_scope  The value is at least 210 mm here.  /  The value is at least 63 cm here.
+  1047  should be compatible     was equivalent       The value is at most 153.48 h here.  /  The value is at least 552528000 ms here.
+   782  should be contradictory  was different_scope  The value is at least 449.9 h here.  /  The value is at most 1133748000.0 ms here.
+   527  should be compatible     was contradictory    The value is 19 min here.  /  The value is at least 1151 s here.
+   235  should be equivalent     was contradictory    The value is 16.32 m here.  /  The value is 16 m here.
+   175  should be compatible     was None             The value is at most 575 mm here.  /  The value is at least 57.5 cm here.
+    19  should be contradictory  was compatible       The value is at most 333.05 h here.  /  The value is 333.1 h here.
+    13  should be contradictory  was equivalent       The value is 11.3 s here.  /  The value is 11.4 s here.

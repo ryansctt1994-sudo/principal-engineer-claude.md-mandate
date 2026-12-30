@@ -1,0 +1,28 @@
+target                                       model      ops  states  failed  failed check
+append, fsync file and directory             ordered     15      10       0  
+append, fsync file and directory             reorder     15      10       0  
+append without fsync                         ordered     11      20      10  durable=10
+      first 'durable' failure: after operation 3: 1 steps had returned, 0 present
+append without fsync                         reorder     11      47      37  durable=10, opens=27
+      first 'durable' failure: after operation 3: 1 steps had returned, 0 present
+      first 'opens' failure: after operation 4: ValueError: invalid literal for int() with base 10: b'\x00\x002'
+append, new file's directory not synced      ordered     13      14       4  durable=4
+      first 'durable' failure: after operation 3: 1 steps had returned, 0 present
+append, new file's directory not synced      reorder     13      14       4  durable=4
+      first 'durable' failure: after operation 3: 1 steps had returned, 0 present
+append in new subdirectory, all synced       ordered     18      11       0  
+append in new subdirectory, all synced       reorder     18      11       0  
+append in new subdirectory, parent not synced ordered     16      15       4  durable=4
+      first 'durable' failure: after operation 5: 1 steps had returned, 0 present
+append in new subdirectory, parent not synced reorder     16      15       4  durable=4
+      first 'durable' failure: after operation 5: 1 steps had returned, 0 present
+replace by rename, all synced                ordered     24      17       0  
+replace by rename, all synced                reorder     24      17       0  
+replace by rename, data not synced           ordered     20      26      10  opens=10
+      first 'opens' failure: after operation 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+replace by rename, data not synced           reorder     20      28      11  opens=11
+      first 'opens' failure: after operation 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+replace by rename, directory not synced      ordered     20      37      20  durable=20
+      first 'durable' failure: after operation 4: 1 steps had returned, 0 present
+replace by rename, directory not synced      reorder     20      37      20  durable=20
+      first 'durable' failure: after operation 4: 1 steps had returned, 0 present
